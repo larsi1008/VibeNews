@@ -3,7 +3,12 @@ import path from 'path';
 import Parser from 'rss-parser';
 import { GoogleGenAI } from '@google/genai';
 
-const parser = new Parser();
+// User-Agent hinzufügen, damit Feeds wie GameStar nicht mit 403 blockieren
+const parser = new Parser({
+  headers: {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+  }
+});
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 // === DEINE EINSTELLUNGEN ===
@@ -58,7 +63,7 @@ Antworte AUSSCHLIESSLICH mit gültigem JSON (ohne Markdown-Codeblöcke):
 
   try {
     const response = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       contents: prompt,
       config: {
         responseMimeType: 'application/json'
