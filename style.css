@@ -687,3 +687,144 @@ body {
   color: var(--muted);
   padding: 2rem 0;
 }
+
+/* Menü-Trenner & Themen-Button */
+.menu-divider {
+  height: 1px;
+  background: var(--rule);
+  margin: 0.35rem 0.25rem;
+}
+
+.topics-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 0.4rem;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.topics-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+/* Themen-Auswahl-Modal (Onboarding) */
+.topics-modal {
+  max-width: 640px;
+}
+
+.topics-header {
+  margin-bottom: 1.25rem;
+  padding-right: 1.5rem;
+}
+
+.topics-kicker {
+  display: inline-block;
+  background: var(--accent-soft);
+  color: var(--accent);
+  margin-bottom: 0.55rem;
+}
+
+.topics-header h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.45rem;
+}
+
+.topics-header p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.topic-chip {
+  --cat-color: #a78bfa;
+  --cat-soft: rgba(167, 139, 250, 0.16);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 0.95rem;
+  border-radius: 14px;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.topic-chip i {
+  color: var(--muted);
+  font-size: 1.05rem;
+  width: 20px;
+  text-align: center;
+}
+
+.topic-chip:hover {
+  transform: translateY(-2px);
+  border-color: var(--cat-color);
+}
+
+.topic-chip.selected {
+  background: var(--cat-soft);
+  border-color: var(--cat-color);
+  color: var(--cat-color);
+  box-shadow: 0 0 0 1px var(--cat-soft);
+}
+
+.topic-chip.selected i {
+  color: var(--cat-color);
+}
+
+.topic-chip[data-cat="gaming"]       { --cat-color: #c084fc; --cat-soft: rgba(192, 132, 252, 0.18); }
+.topic-chip[data-cat="tech"]         { --cat-color: #38bdf8; --cat-soft: rgba(56, 189, 248, 0.18); }
+.topic-chip[data-cat="gesundheit"]   { --cat-color: #fb7185; --cat-soft: rgba(251, 113, 133, 0.18); }
+.topic-chip[data-cat="wissenschaft"] { --cat-color: #818cf8; --cat-soft: rgba(129, 140, 248, 0.18); }
+.topic-chip[data-cat="umwelt"]       { --cat-color: #34d399; --cat-soft: rgba(52, 211, 153, 0.18); }
+.topic-chip[data-cat="gesellschaft"] { --cat-color: #fbbf24; --cat-soft: rgba(251, 191, 36, 0.18); }
+.topic-chip[data-cat="media"]        { --cat-color: #fb923c; --cat-soft: rgba(251, 146, 60, 0.18); }
+.topic-chip[data-cat="lokal"]        { --cat-color: #2dd4bf; --cat-soft: rgba(45, 212, 191, 0.18); }
+.topic-chip[data-cat="politik"]      { --cat-color: #94a3b8; --cat-soft: rgba(148, 163, 184, 0.18); }
+
+.topics-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 1rem;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #8b5cf6, #38bdf8);
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
