@@ -8,7 +8,7 @@ const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 // === DEINE EINSTELLUNGEN ===
 const MIN_SCORE = 7;        // Positivitäts-Skala 1-10 (höher = strenger)
-const MAX_ARTICLES = 3000;    // Wie viele Artikel maximal gespeichert werden
+const MAX_ARTICLES = 3000;  // Wie viele Artikel maximal gespeichert werden
 
 // Globale & deutsche Quellen (kannst du beliebig erweitern)
 const FEEDS = [
@@ -16,7 +16,7 @@ const FEEDS = [
   { name: 'Tagesschau', url: 'https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml', lang: 'de' },
   { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/feed/', lang: 'en' },
   { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/all.xml', lang: 'en' },
-  // Beispiele für Tech & Gaming:
+  // Tech & Gaming:
   { name: 'heise online', url: 'https://www.heise.de/rss/heise-atom.xml', lang: 'de' },
   { name: 'Golem.de', url: 'https://rss.golem.de/rss.php?feed=RSS2.0', lang: 'de' },
   { name: 'GameStar', url: 'https://www.gamestar.de/rss/gamestar.rss', lang: 'de' }
@@ -34,24 +34,25 @@ Titel: ${title}
 Kurztext: ${snippet}
 
 Regeln für die Bewertung:
-- Vergib einen "score" von 1 bis 10 (10 = großer positiver Fortschritt für Menschheit, Medizin, Umwelt, Wissenschaft oder Gesellschaft).
+- Vergib einen "score" von 1 bis 10 (10 = großer positiver Fortschritt, spannende Innovation, nützliche Verbesserung oder erfreuliche Neuigkeit für Menschheit, Medizin, Umwelt, Wissenschaft, Gesellschaft, Tech, Gaming oder Medien).
 - AUSSCHLUSSKRITERIEN (setze score auf 1):
-  * Promi-, Klatsch-, Boulevard- oder Entertainment-News
-  * Sport-Ergebnisse, Spielertransfers oder Sportereignisse
-  * Kriege, Unfälle, Verbrechen, Skandale, negative Prognosen
-  * Reine Werbung oder inhaltsleeres Clickbait
+  - Promi-, Klatsch- oder Boulevard-News
+  - Sport-Ergebnisse, Spielertransfers oder Sportereignisse
+  - Kriege, Unfälle, Verbrechen, Skandale, negative Prognosen
+  - Reine Werbung oder inhaltsleeres Clickbait
 
 Wenn der Artikel potenziell relevant ist (score >= ${MIN_SCORE}):
 - Übersetze und formuliere "honestTitle" auf DEUTSCH: sachlich, ehrlich, ohne Clickbait.
 - Übersetze und fasse "summary" auf DEUTSCH in 2 bis 3 klaren, ruhigen Sätzen zusammen (nur basierend auf den gegebenen Infos).
-- Vergib eine kurze deutsche Kategorie (z. B. Gesundheit, Wissenschaft, Umwelt, Gesellschaft, Technik).
+- Vergib eine kurze deutsche Kategorie – nutze GENAU EINE aus dieser Liste:
+  Lokal, Gesundheit, Wissenschaft, Umwelt, Gesellschaft, Tech, Gaming, Media
 
 Antworte AUSSCHLIESSLICH mit gültigem JSON (ohne Markdown-Codeblöcke):
 {
   "score": 8,
   "honestTitle": "Sachlicher deutscher Titel",
   "summary": "Kurze deutsche Zusammenfassung.",
-  "category": "Wissenschaft"
+  "category": "Gaming"
 }
 `;
 
