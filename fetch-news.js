@@ -8,7 +8,7 @@ const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 // === DEINE EINSTELLUNGEN ===
 const MIN_SCORE = 7;        // Positivitäts-Skala 1-10 (höher = strenger)
-const MAX_ARTICLES = 30;    // Wie viele Artikel maximal gespeichert werden
+const MAX_ARTICLES = 3000;    // Wie viele Artikel maximal gespeichert werden
 
 // Globale & deutsche Quellen (kannst du beliebig erweitern)
 const FEEDS = [
