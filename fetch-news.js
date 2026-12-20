@@ -15,7 +15,11 @@ const FEEDS = [
   { name: 'Rheinische Post', url: 'https://rp-online.de/feed.rss', lang: 'de' },
   { name: 'Tagesschau', url: 'https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml', lang: 'de' },
   { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/feed/', lang: 'en' },
-  { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/all.xml', lang: 'en' }
+  { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/all.xml', lang: 'en' },
+  // Beispiele für Tech & Gaming:
+  { name: 'heise online', url: 'https://www.heise.de/rss/heise-atom.xml', lang: 'de' },
+  { name: 'Golem.de', url: 'https://rss.golem.de/rss.php?feed=RSS2.0', lang: 'de' },
+  { name: 'GameStar', url: 'https://www.gamestar.de/rss/gamestar.rss', lang: 'de' }
 ];
 // ===========================
 
