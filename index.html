@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gute Nachrichten – Die ruhige Ausgabe</title>
-  <!-- Font Awesome Icons ("fafa") -->
+  <title>Vibe News – Ruhig &amp; Positiv</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -15,15 +14,19 @@
     </button>
 
     <div class="masthead-title">
-      <div class="edition-meta" id="edition-date">Ausgabe wird geladen…</div>
-      <h1>Gute Nachrichten</h1>
+      <div class="edition-meta">
+        <span id="edition-date">Ausgabe wird geladen…</span>
+        <span class="dot-sep">·</span>
+        <span id="update-timer"><i class="fa-regular fa-clock"></i> Nächstes Update: --:--</span>
+      </div>
+      <h1>Vibe News</h1>
       <p class="tagline">Sachlich · Ohne Clickbait · Nur Positives</p>
     </div>
 
     <div class="masthead-spacer" id="active-filter-badge">Alle</div>
   </header>
 
-  <!-- Burger-Menü -->
+  <!-- Burger-Menü mit Ressorts & Settings -->
   <div id="menu-backdrop" class="menu-backdrop" hidden></div>
   <nav id="side-menu" class="side-menu" aria-label="Kategorien und Einstellungen">
     <div class="side-menu-header">
@@ -36,6 +39,7 @@
     <ul id="category-list" class="category-list">
       <li><button data-category="Alle" class="active"><i class="fa-solid fa-newspaper"></i> Alle Ausgaben</button></li>
       <li><button data-category="Lokal"><i class="fa-solid fa-location-dot"></i> Lokale News</button></li>
+      <li><button data-category="Politik"><i class="fa-solid fa-landmark"></i> Politik</button></li>
       <li><button data-category="Gesundheit"><i class="fa-solid fa-heart-pulse"></i> Gesundheit</button></li>
       <li><button data-category="Wissenschaft"><i class="fa-solid fa-flask"></i> Wissenschaft</button></li>
       <li><button data-category="Umwelt"><i class="fa-solid fa-leaf"></i> Umwelt</button></li>
@@ -45,6 +49,26 @@
       <li><button data-category="Media"><i class="fa-solid fa-film"></i> Media</button></li>
     </ul>
 
+    <div class="side-menu-settings">
+      <h3>Persönliche Filter</h3>
+
+      <label class="toggle-row">
+        <span>Politik ausblenden</span>
+        <input type="checkbox" id="hide-politics-toggle" />
+      </label>
+
+      <label class="input-label" for="muted-words-input">
+        Themen / Wörter stummschalten
+      </label>
+      <input
+        type="text"
+        id="muted-words-input"
+        class="muted-input"
+        placeholder="z. B. AfD, Wahl, Partei"
+      />
+      <small class="input-hint">Kommagetrennt – wird nur in deinem Browser gespeichert.</small>
+    </div>
+
     <div class="side-menu-footer">
       <button id="theme-toggle" class="theme-btn">
         <i class="fa-solid fa-sun"></i> Hell-Modus aktivieren
@@ -52,30 +76,34 @@
     </div>
   </nav>
 
-  <!-- Moderne Editorial-Ausgabe -->
+  <!-- Feed-Bereich (10 -> Infinite Scroll bis 50 -> Nächste Seite) -->
   <main class="newspaper-stage">
-    <div class="book-viewport">
-      <article id="newspaper-sheet" class="newspaper-sheet">
-        <div class="sheet-header">
-          <span id="sheet-section">Ressort: Alle</span>
-          <span id="page-indicator">Seite 1</span>
-        </div>
+    <section id="feed-container" class="feed-container">
+      <div class="sheet-header">
+        <span id="sheet-section">Ressort: Alle</span>
+        <span id="page-indicator">Seite 1</span>
+      </div>
 
-        <div id="page-grid" class="page-grid">
-          <p class="status-text">Die Ausgabe wird geladen…</p>
-        </div>
+      <div id="page-grid" class="page-grid">
+        <p class="status-text">Die Ausgabe wird geladen…</p>
+      </div>
 
-        <div class="sheet-footer">
-          <button id="prev-page" class="turn-btn" aria-label="Vorherige Seite">
-            <i class="fa-solid fa-arrow-left"></i> Zurück
-          </button>
-          <span class="swipe-hint">Wischen, klicken oder Pfeiltasten</span>
-          <button id="next-page" class="turn-btn" aria-label="Nächste Seite">
-            Umblättern <i class="fa-solid fa-arrow-right"></i>
-          </button>
-        </div>
-      </article>
-    </div>
+      <!-- Unsichtbarer Trigger fürs automatische Nachladen beim Scrollen -->
+      <div id="scroll-sentinel" class="scroll-sentinel"></div>
+
+      <div id="scroll-status" class="scroll-status"></div>
+
+      <!-- Seiten-Navigation (erscheint nach 50 Artikeln oder zum Zurückgehen) -->
+      <div id="pagination-bar" class="sheet-footer" hidden>
+        <button id="prev-page" class="turn-btn" aria-label="Vorherige Seite">
+          <i class="fa-solid fa-arrow-left"></i> Vorherige Seite
+        </button>
+        <span id="pagination-info" class="swipe-hint"></span>
+        <button id="next-page" class="turn-btn" aria-label="Nächste Seite">
+          Nächste Seite <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
   </main>
 
   <!-- Detail-Modal mit ausführlicher Zusammenfassung -->
