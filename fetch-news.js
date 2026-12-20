@@ -48,7 +48,8 @@ Regeln für die Bewertung:
 
 Wenn der Artikel potenziell relevant ist (score >= ${MIN_SCORE}):
 - Übersetze und formuliere "honestTitle" auf DEUTSCH: sachlich, ehrlich, ohne Clickbait.
-- Übersetze und fasse "summary" auf DEUTSCH in 2 bis 3 klaren, ruhigen Sätzen zusammen (nur basierend auf den gegebenen Infos).
+- Übersetze und schreibe "summary" auf DEUTSCH: eine kurze, knackige Zusammenfassung in 1 bis 2 Sätzen für die Vorschaukarte.
+- Übersetze und schreibe "detailedSummary" auf DEUTSCH: eine ausführlichere, ruhige Zusammenfassung in 4 bis 6 Sätzen (mit den wichtigsten Hintergründen und warum das eine gute Nachricht ist – ohne Dinge dazuzuerfinden, die nicht im Text stehen).
 - Vergib eine kurze deutsche Kategorie – nutze GENAU EINE aus dieser Liste:
   Lokal, Gesundheit, Wissenschaft, Umwelt, Gesellschaft, Tech, Gaming, Media
 
@@ -56,8 +57,9 @@ Antworte AUSSCHLIESSLICH mit gültigem JSON (ohne Markdown-Codeblöcke):
 {
   "score": 8,
   "honestTitle": "Sachlicher deutscher Titel",
-  "summary": "Kurze deutsche Zusammenfassung.",
-  "category": "Gaming"
+  "summary": "Kurze 1-2 Satz Vorschau.",
+  "detailedSummary": "Ausführlichere Zusammenfassung in 4-6 Sätzen.",
+  "category": "Tech"
 }
 `;
 
