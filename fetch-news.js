@@ -24,7 +24,11 @@ const FEEDS = [
   // Tech & Gaming:
   { name: 'heise online', url: 'https://www.heise.de/rss/heise-atom.xml', lang: 'de' },
   { name: 'Golem.de', url: 'https://rss.golem.de/rss.php?feed=RSS2.0', lang: 'de' },
-  { name: 'GameStar', url: 'https://www.gamestar.de/rss/gamestar.rss', lang: 'de' }
+  { name: 'GameStar', url: 'https://www.gamestar.de/rss/gamestar.rss', lang: 'de' },
+  { name: 'Rock Paper Shotgun', url: 'https://www.rockpapershotgun.com/feed', lang: 'en' },
+  { name: 'PC Gamer', url: 'https://www.pcgamer.com/rss/', lang: 'en' },
+  { name: 'IGN', url: 'https://feeds.feedburner.com/ign/all', lang: 'en' },
+  { name: 'Polygon', url: 'https://www.polygon.com/rss/index.xml', lang: 'en' }
 ];
 // ===========================
 
