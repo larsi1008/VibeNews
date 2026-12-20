@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gute Nachrichten</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Gute Nachrichten</h1>
+    <p>Ruhig, sachlich und ohne Clickbait – automatisch gefiltert.</p>
+  </header>
+
+  <main>
+    <div id="news-grid" class="news-grid">
+      <p class="status-text">Lade Nachrichten...</p>
+    </div>
+  </main>
+
+  <dialog id="article-modal" class="article-modal">
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Schließen">×</button>
+      <div class="modal-meta">
+        <span id="modal-category" class="badge"></span>
+        <span id="modal-source" class="source"></span>
+      </div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-footer">
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="original-link">
+          Originalartikel öffnen ↗
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
