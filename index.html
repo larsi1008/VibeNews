@@ -23,10 +23,10 @@
       <p class="tagline">Sachlich · Ohne Clickbait · Nur Positives</p>
     </div>
 
-    <div class="masthead-spacer" id="active-filter-badge">Alle</div>
+    <div class="masthead-spacer" id="active-filter-badge">Mein Feed</div>
   </header>
 
-  <!-- Burger-Menü mit Ressorts & Settings -->
+  <!-- Burger-Menü mit Mein Feed, Alle, Ressorts & Settings -->
   <div id="menu-backdrop" class="menu-backdrop" hidden></div>
   <nav id="side-menu" class="side-menu" aria-label="Kategorien und Einstellungen">
     <div class="side-menu-header">
@@ -37,7 +37,9 @@
     </div>
 
     <ul id="category-list" class="category-list">
-      <li><button data-category="Alle" class="active"><i class="fa-solid fa-newspaper"></i> Alle Ausgaben</button></li>
+      <li><button data-category="Mein Feed" class="active"><i class="fa-solid fa-sparkles"></i> Mein Feed</button></li>
+      <li><button data-category="Alle"><i class="fa-solid fa-newspaper"></i> Alle Ausgaben</button></li>
+      <li class="menu-divider"></li>
       <li><button data-category="Lokal"><i class="fa-solid fa-location-dot"></i> Lokale News</button></li>
       <li><button data-category="Politik"><i class="fa-solid fa-landmark"></i> Politik</button></li>
       <li><button data-category="Gesundheit"><i class="fa-solid fa-heart-pulse"></i> Gesundheit</button></li>
@@ -52,19 +54,18 @@
     <div class="side-menu-settings">
       <h3>Persönliche Filter</h3>
 
-      <label class="toggle-row">
-        <span>Politik ausblenden</span>
-        <input type="checkbox" id="hide-politics-toggle" />
-      </label>
+      <button id="open-topics-btn" class="topics-btn">
+        <i class="fa-solid fa-sliders"></i> Themen für „Mein Feed“ anpassen
+      </button>
 
       <label class="input-label" for="muted-words-input">
-        Themen / Wörter stummschalten
+        Begriffe stummschalten
       </label>
       <input
         type="text"
         id="muted-words-input"
         class="muted-input"
-        placeholder="z. B. AfD, Wahl, Partei"
+        placeholder="z. B. Werbung, Gerüchte, Spoiler"
       />
       <small class="input-hint">Kommagetrennt – wird nur in deinem Browser gespeichert.</small>
     </div>
@@ -76,11 +77,11 @@
     </div>
   </nav>
 
-  <!-- Feed-Bereich (10 -> Infinite Scroll bis 50 -> Nächste Seite) -->
+  <!-- Feed-Bereich -->
   <main class="newspaper-stage">
     <section id="feed-container" class="feed-container">
       <div class="sheet-header">
-        <span id="sheet-section">Ressort: Alle</span>
+        <span id="sheet-section">Ressort: Mein Feed</span>
         <span id="page-indicator">Seite 1</span>
       </div>
 
@@ -88,12 +89,9 @@
         <p class="status-text">Die Ausgabe wird geladen…</p>
       </div>
 
-      <!-- Unsichtbarer Trigger fürs automatische Nachladen beim Scrollen -->
       <div id="scroll-sentinel" class="scroll-sentinel"></div>
-
       <div id="scroll-status" class="scroll-status"></div>
 
-      <!-- Seiten-Navigation (erscheint nach 50 Artikeln oder zum Zurückgehen) -->
       <div id="pagination-bar" class="sheet-footer" hidden>
         <button id="prev-page" class="turn-btn" aria-label="Vorherige Seite">
           <i class="fa-solid fa-arrow-left"></i> Vorherige Seite
@@ -105,6 +103,28 @@
       </div>
     </section>
   </main>
+
+  <!-- Themen-Auswahlfenster (Onboarding & Anpassung) -->
+  <dialog id="topics-modal" class="article-modal topics-modal">
+    <div class="modal-content">
+      <button id="topics-close" class="close-btn modal-close" aria-label="Schließen">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="topics-header">
+        <span class="badge topics-kicker">Dein persönlicher Feed</span>
+        <h2>Welche Themen möchtest du sehen?</h2>
+        <p>Klicke einfach an, was dich interessiert. Du kannst die Auswahl jederzeit im Menü ändern.</p>
+      </div>
+
+      <div id="topics-grid" class="topics-grid"></div>
+
+      <div class="topics-actions">
+        <button id="topics-select-all" class="turn-btn" type="button">Alle auswählen</button>
+        <button id="topics-save" class="primary-btn" type="button">Feed speichern</button>
+      </div>
+    </div>
+  </dialog>
 
   <!-- Detail-Modal mit ausführlicher Zusammenfassung -->
   <dialog id="article-modal" class="article-modal">
