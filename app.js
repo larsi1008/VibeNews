@@ -1,7 +1,14 @@
-const ARTICLES_PER_PAGE = 5;
+// === EINSTELLUNGEN ===
+const INITIAL_BATCH = 10;        // Start-Anzahl Artikel
+const SCROLL_BATCH = 10;         // Wie viele beim Scrollen nachgeladen werden
+const ARTICLES_PER_PAGE = 50;    // Ab 50 Artikeln kommt der "Nächste Seite"-Button
+const UPDATE_INTERVAL_HOURS = 1; // 1 = jede Stunde, 3 = alle 3 Stunden (passend zu update.yml)
+const NEW_BADGE_HOURS = 3;       // Wie lange ein Artikel das "NEU"-Banner trägt
+// =====================
 
 const CATEGORY_ICONS = {
   lokal: 'fa-location-dot',
+  politik: 'fa-landmark',
   gesundheit: 'fa-heart-pulse',
   wissenschaft: 'fa-flask',
   umwelt: 'fa-leaf',
@@ -19,28 +26,44 @@ function getCategoryIcon(category) {
   return 'fa-newspaper';
 }
 
+function isNewArticle(isoString) {
+  if (!isoString) return false;
+  const ageMs = Date.now() - new Date(isoString).getTime();
+  return ageMs >= 0 && ageMs <= NEW_BADGE_HOURS * 60 * 60 * 1000;
+}
+
 let allArticles = [];
 let filteredArticles = [];
 let currentCategory = 'Alle';
 let currentPage = 0;
-let isTurning = false;
+let loadedOnPage = 0;
 
-const sheet = document.getElementById('newspaper-sheet');
+// DOM-Elemente
+const feedContainer = document.getElementById('feed-container');
 const pageGrid = document.getElementById('page-grid');
 const pageIndicator = document.getElementById('page-indicator');
 const sheetSection = document.getElementById('sheet-section');
 const activeFilterBadge = document.getElementById('active-filter-badge');
 const editionDate = document.getElementById('edition-date');
+const updateTimer = document.getElementById('update-timer');
+const scrollSentinel = document.getElementById('scroll-sentinel');
+const scrollStatus = document.getElementById('scroll-status');
+const paginationBar = document.getElementById('pagination-bar');
+const paginationInfo = document.getElementById('pagination-info');
 const prevBtn = document.getElementById('prev-page');
 const nextBtn = document.getElementById('next-page');
 
+// Burger-Menü & Settings
 const menuToggle = document.getElementById('menu-toggle');
 const menuClose = document.getElementById('menu-close');
 const sideMenu = document.getElementById('side-menu');
 const menuBackdrop = document.getElementById('menu-backdrop');
 const categoryButtons = document.querySelectorAll('#category-list button');
+const hidePoliticsToggle = document.getElementById('hide-politics-toggle');
+const mutedWordsInput = document.getElementById('muted-words-input');
 const themeToggle = document.getElementById('theme-toggle');
 
+// Modal
 const modal = document.getElementById('article-modal');
 const modalClose = document.getElementById('modal-close');
 const modalIcon = document.getElementById('modal-icon');
@@ -58,6 +81,32 @@ editionDate.textContent = new Date().toLocaleDateString('de-DE', {
   year: 'numeric'
 });
 
+// Live-Countdown bis zum nächsten Cronjob-Lauf (volle Stunde UTC)
+function updateCountdown() {
+  const now = new Date();
+  const next = new Date(now);
+  next.setUTCMinutes(0, 0, 0);
+
+  const currentHour = next.getUTCHours();
+  const nextHour = (Math.floor(currentHour / UPDATE_INTERVAL_HOURS) + 1) * UPDATE_INTERVAL_HOURS;
+  next.setUTCHours(nextHour);
+
+  const diffMs = Math.max(0, next - now);
+  const totalSec = Math.floor(diffMs / 1000);
+  const hours = Math.floor(totalSec / 3600);
+  const mins = Math.floor((totalSec % 3600) / 60);
+  const secs = totalSec % 60;
+
+  const pad = (n) => String(n).padStart(2, '0');
+  const timeStr = hours > 0
+    ? `${hours}:${pad(mins)}:${pad(secs)}`
+    : `${pad(mins)}:${pad(secs)}`;
+
+  updateTimer.innerHTML = `<i class="fa-regular fa-clock"></i> Nächstes Update in ${timeStr}`;
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
 function formatDateTime(isoString) {
   if (!isoString) return '';
   const d = new Date(isoString);
@@ -73,20 +122,20 @@ function formatDateTime(isoString) {
   return `${datePart} · ${timePart} Uhr`;
 }
 
+// Menü
 function openMenu() {
   sideMenu.classList.add('open');
   menuBackdrop.hidden = false;
 }
-
 function closeMenu() {
   sideMenu.classList.remove('open');
   menuBackdrop.hidden = true;
 }
-
 menuToggle.addEventListener('click', openMenu);
 menuClose.addEventListener('click', closeMenu);
 menuBackdrop.addEventListener('click', closeMenu);
 
+// Dark/Light Mode (Standard: dark)
 const savedTheme = localStorage.getItem('news-theme') || 'dark';
 document.documentElement.setAttribute('data-theme', savedTheme);
 updateThemeButton(savedTheme);
@@ -96,7 +145,6 @@ function updateThemeButton(theme) {
     ? '<i class="fa-solid fa-sun"></i> Hell-Modus aktivieren'
     : '<i class="fa-solid fa-moon"></i> Dark-Modus aktivieren';
 }
-
 themeToggle.addEventListener('click', () => {
   const current = document.documentElement.getAttribute('data-theme');
   const next = current === 'dark' ? 'light' : 'dark';
@@ -105,27 +153,50 @@ themeToggle.addEventListener('click', () => {
   updateThemeButton(next);
 });
 
+// Persönliche Filter
+let hidePolitics = localStorage.getItem('news-hide-politics') === 'true';
+let mutedWordsRaw = localStorage.getItem('news-muted-words') || '';
+hidePoliticsToggle.checked = hidePolitics;
+mutedWordsInput.value = mutedWordsRaw;
+
+hidePoliticsToggle.addEventListener('change', () => {
+  hidePolitics = hidePoliticsToggle.checked;
+  localStorage.setItem('news-hide-politics', hidePolitics);
+  resetAndRender();
+});
+
+mutedWordsInput.addEventListener('input', () => {
+  mutedWordsRaw = mutedWordsInput.value;
+  localStorage.setItem('news-muted-words', mutedWordsRaw);
+  resetAndRender();
+});
+
 categoryButtons.forEach(btn => {
   btn.addEventListener('click', () => {
     categoryButtons.forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     currentCategory = btn.dataset.category;
-    currentPage = 0;
-    applyFilter();
-    renderPage();
     closeMenu();
+    resetAndRender();
   });
 });
 
 function applyFilter() {
-  if (currentCategory === 'Alle') {
-    filteredArticles = allArticles;
-  } else {
-    filteredArticles = allArticles.filter(article => {
-      const cat = (article.category || '').toLowerCase();
-      return cat.includes(currentCategory.toLowerCase());
-    });
-  }
+  const mutedList = mutedWordsRaw
+    .split(',')
+    .map(w => w.trim().toLowerCase())
+    .filter(Boolean);
+
+  filteredArticles = allArticles.filter(article => {
+    const cat = (article.category || '').toLowerCase();
+    const text = `${article.honestTitle || ''} ${article.summary || ''} ${article.detailedSummary || ''}`.toLowerCase();
+
+    if (hidePolitics && cat.includes('politik')) return false;
+    if (mutedList.some(word => text.includes(word))) return false;
+    if (currentCategory !== 'Alle' && !cat.includes(currentCategory.toLowerCase())) return false;
+    return true;
+  });
+
   activeFilterBadge.textContent = currentCategory;
   sheetSection.textContent = `Ressort: ${currentCategory}`;
 }
@@ -150,93 +221,127 @@ modal.addEventListener('click', (e) => {
   if (e.target === modal) modal.close();
 });
 
-function renderPage() {
+function createArticleCard(article) {
+  const iconClass = getCategoryIcon(article.category);
+  const newBadgeHtml = isNewArticle(article.publishedAt)
+    ? '<span class="new-badge">Neu</span>'
+    : '';
+
+  const el = document.createElement('div');
+  el.className = 'article-item';
+  el.innerHTML = `
+    <div class="icon-tile">
+      <i class="fa-solid ${iconClass}"></i>
+    </div>
+    <div class="article-body">
+      <div class="card-meta">
+        ${newBadgeHtml}
+        <span class="badge">${article.category || 'Allgemein'}</span>
+        <span class="source">${article.source}</span>
+      </div>
+      <h2>${article.honestTitle}</h2>
+      <p class="article-excerpt">${article.summary}</p>
+      <div class="article-date">
+        <i class="fa-regular fa-clock"></i> ${formatDateTime(article.publishedAt)}
+      </div>
+    </div>
+  `;
+  el.addEventListener('click', () => openModal(article));
+  return el;
+}
+
+function getCurrentPageArticles() {
+  const start = currentPage * ARTICLES_PER_PAGE;
+  return filteredArticles.slice(start, start + ARTICLES_PER_PAGE);
+}
+
+function updateControls() {
   const totalPages = Math.max(1, Math.ceil(filteredArticles.length / ARTICLES_PER_PAGE));
-  if (currentPage >= totalPages) currentPage = totalPages - 1;
+  const pageArticles = getCurrentPageArticles();
 
   pageIndicator.textContent = `Seite ${currentPage + 1} von ${totalPages}`;
+
+  if (loadedOnPage < pageArticles.length) {
+    scrollStatus.textContent = `Zeige ${loadedOnPage} von ${pageArticles.length} Artikeln auf dieser Seite – scrolle für mehr.`;
+  } else if (pageArticles.length > 0 && currentPage < totalPages - 1) {
+    scrollStatus.textContent = `Alle ${pageArticles.length} Artikel dieser Seite geladen.`;
+  } else {
+    scrollStatus.textContent = '';
+  }
+
+  // Seiten-Bar anzeigen, wenn es mehr als 1 Seite gibt und diese Seite fertig geladen ist
+  const showPagination = totalPages > 1 && (loadedOnPage >= pageArticles.length || currentPage > 0);
+  paginationBar.hidden = !showPagination;
   prevBtn.disabled = currentPage === 0;
   nextBtn.disabled = currentPage >= totalPages - 1;
+  paginationInfo.textContent = `Seite ${currentPage + 1} / ${totalPages}`;
+}
 
-  const start = currentPage * ARTICLES_PER_PAGE;
-  const pageArticles = filteredArticles.slice(start, start + ARTICLES_PER_PAGE);
+function appendNextBatch(count) {
+  const pageArticles = getCurrentPageArticles();
+  if (loadedOnPage >= pageArticles.length) return;
+
+  const nextItems = pageArticles.slice(loadedOnPage, loadedOnPage + count);
+  for (const article of nextItems) {
+    pageGrid.appendChild(createArticleCard(article));
+  }
+  loadedOnPage += nextItems.length;
+  updateControls();
+}
+
+function renderCurrentPage() {
+  const pageArticles = getCurrentPageArticles();
+  pageGrid.innerHTML = '';
+  loadedOnPage = 0;
 
   if (!pageArticles.length) {
     pageGrid.innerHTML = '<p class="status-text">In diesem Ressort gibt es aktuell noch keine Artikel.</p>';
+    scrollStatus.textContent = '';
+    paginationBar.hidden = true;
+    pageIndicator.textContent = 'Seite 1 von 1';
     return;
   }
 
-  pageGrid.innerHTML = '';
-  for (const article of pageArticles) {
-    const iconClass = getCategoryIcon(article.category);
-    const el = document.createElement('div');
-    el.className = 'article-item';
-    el.innerHTML = `
-      <div class="icon-tile">
-        <i class="fa-solid ${iconClass}"></i>
-      </div>
-      <div class="article-body">
-        <div class="card-meta">
-          <span class="badge">${article.category || 'Allgemein'}</span>
-          <span class="source">${article.source}</span>
-        </div>
-        <h2>${article.honestTitle}</h2>
-        <p class="article-excerpt">${article.summary}</p>
-        <div class="article-date">
-          <i class="fa-regular fa-clock"></i> ${formatDateTime(article.publishedAt)}
-        </div>
-      </div>
-    `;
-    el.addEventListener('click', () => openModal(article));
-    pageGrid.appendChild(el);
-  }
+  appendNextBatch(INITIAL_BATCH);
 }
 
-function turnPage(direction) {
+function resetAndRender() {
+  currentPage = 0;
+  applyFilter();
+  renderCurrentPage();
+}
+
+function goToPage(targetPage) {
   const totalPages = Math.max(1, Math.ceil(filteredArticles.length / ARTICLES_PER_PAGE));
-  const nextPage = currentPage + direction;
-  if (isTurning || nextPage < 0 || nextPage >= totalPages) return;
+  if (targetPage < 0 || targetPage >= totalPages) return;
 
-  isTurning = true;
-  const animClass = direction > 0 ? 'turning-next' : 'turning-prev';
-  sheet.classList.add(animClass);
-
+  feedContainer.classList.add('switching');
   setTimeout(() => {
-    currentPage = nextPage;
-    renderPage();
-    sheet.classList.remove(animClass);
-    isTurning = false;
+    currentPage = targetPage;
+    renderCurrentPage();
+    feedContainer.classList.remove('switching');
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, 240);
+  }, 180);
 }
 
-prevBtn.addEventListener('click', () => turnPage(-1));
-nextBtn.addEventListener('click', () => turnPage(1));
+prevBtn.addEventListener('click', () => goToPage(currentPage - 1));
+nextBtn.addEventListener('click', () => goToPage(currentPage + 1));
 
-document.addEventListener('keydown', (e) => {
-  if (modal.open || sideMenu.classList.contains('open')) return;
-  if (e.key === 'ArrowRight') turnPage(1);
-  if (e.key === 'ArrowLeft') turnPage(-1);
-});
-
-let touchStartX = 0;
-sheet.addEventListener('touchstart', (e) => {
-  touchStartX = e.changedTouches[0].screenX;
-}, { passive: true });
-
-sheet.addEventListener('touchend', (e) => {
-  const diff = e.changedTouches[0].screenX - touchStartX;
-  if (Math.abs(diff) > 60) {
-    turnPage(diff < 0 ? 1 : -1);
+// Automatisches Nachladen beim Runterscrollen (IntersectionObserver)
+const observer = new IntersectionObserver((entries) => {
+  if (entries[0].isIntersecting) {
+    appendNextBatch(SCROLL_BATCH);
   }
-}, { passive: true });
+}, { rootMargin: '200px' });
+
+observer.observe(scrollSentinel);
 
 async function loadNews() {
   try {
     const res = await fetch('./data/news.json?t=' + Date.now());
     allArticles = await res.json();
     applyFilter();
-    renderPage();
+    renderCurrentPage();
   } catch (err) {
     pageGrid.innerHTML = '<p class="status-text">Fehler beim Laden der Ausgabe.</p>';
     console.error(err);
