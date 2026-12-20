@@ -1,4 +1,23 @@
-const ARTICLES_PER_PAGE = 5; // 1 großer Aufmacher + 4 Spalten-Artikel pro Zeitungsseite
+const ARTICLES_PER_PAGE = 5;
+
+const CATEGORY_ICONS = {
+  lokal: 'fa-location-dot',
+  gesundheit: 'fa-heart-pulse',
+  wissenschaft: 'fa-flask',
+  umwelt: 'fa-leaf',
+  gesellschaft: 'fa-people-group',
+  tech: 'fa-microchip',
+  gaming: 'fa-gamepad',
+  media: 'fa-film'
+};
+
+function getCategoryIcon(category) {
+  const key = (category || '').toLowerCase();
+  for (const [name, iconClass] of Object.entries(CATEGORY_ICONS)) {
+    if (key.includes(name)) return iconClass;
+  }
+  return 'fa-newspaper';
+}
 
 let allArticles = [];
 let filteredArticles = [];
@@ -6,7 +25,6 @@ let currentCategory = 'Alle';
 let currentPage = 0;
 let isTurning = false;
 
-// DOM-Elemente
 const sheet = document.getElementById('newspaper-sheet');
 const pageGrid = document.getElementById('page-grid');
 const pageIndicator = document.getElementById('page-indicator');
@@ -16,7 +34,6 @@ const editionDate = document.getElementById('edition-date');
 const prevBtn = document.getElementById('prev-page');
 const nextBtn = document.getElementById('next-page');
 
-// Burger-Menü
 const menuToggle = document.getElementById('menu-toggle');
 const menuClose = document.getElementById('menu-close');
 const sideMenu = document.getElementById('side-menu');
@@ -24,16 +41,16 @@ const menuBackdrop = document.getElementById('menu-backdrop');
 const categoryButtons = document.querySelectorAll('#category-list button');
 const themeToggle = document.getElementById('theme-toggle');
 
-// Modal
 const modal = document.getElementById('article-modal');
 const modalClose = document.getElementById('modal-close');
+const modalIcon = document.getElementById('modal-icon');
 const modalCategory = document.getElementById('modal-category');
 const modalSource = document.getElementById('modal-source');
+const modalDate = document.getElementById('modal-date');
 const modalTitle = document.getElementById('modal-title');
 const modalSummary = document.getElementById('modal-summary');
 const modalLink = document.getElementById('modal-link');
 
-// Heutiges Datum als Zeitungs-Ausgabe anzeigen
 editionDate.textContent = new Date().toLocaleDateString('de-DE', {
   weekday: 'long',
   day: '2-digit',
@@ -41,16 +58,21 @@ editionDate.textContent = new Date().toLocaleDateString('de-DE', {
   year: 'numeric'
 });
 
-function formatDate(isoString) {
+function formatDateTime(isoString) {
   if (!isoString) return '';
-  return new Date(isoString).toLocaleDateString('de-DE', {
+  const d = new Date(isoString);
+  const datePart = d.toLocaleDateString('de-DE', {
     day: '2-digit',
     month: 'short',
     year: 'numeric'
   });
+  const timePart = d.toLocaleTimeString('de-DE', {
+    hour: '2-digit',
+    minute: '2-digit'
+  });
+  return `${datePart} · ${timePart} Uhr`;
 }
 
-// Menü öffnen / schließen
 function openMenu() {
   sideMenu.classList.add('open');
   menuBackdrop.hidden = false;
@@ -65,20 +87,24 @@ menuToggle.addEventListener('click', openMenu);
 menuClose.addEventListener('click', closeMenu);
 menuBackdrop.addEventListener('click', closeMenu);
 
-// Dark/Light Mode (Standard: dark)
 const savedTheme = localStorage.getItem('news-theme') || 'dark';
 document.documentElement.setAttribute('data-theme', savedTheme);
-themeToggle.textContent = savedTheme === 'dark' ? '☀ Hell-Modus aktivieren' : '☾ Dark-Modus aktivieren';
+updateThemeButton(savedTheme);
+
+function updateThemeButton(theme) {
+  themeToggle.innerHTML = theme === 'dark'
+    ? '<i class="fa-solid fa-sun"></i> Hell-Modus aktivieren'
+    : '<i class="fa-solid fa-moon"></i> Dark-Modus aktivieren';
+}
 
 themeToggle.addEventListener('click', () => {
   const current = document.documentElement.getAttribute('data-theme');
   const next = current === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
   localStorage.setItem('news-theme', next);
-  themeToggle.textContent = next === 'dark' ? '☀ Hell-Modus aktivieren' : '☾ Dark-Modus aktivieren';
+  updateThemeButton(next);
 });
 
-// Kategorie filtern
 categoryButtons.forEach(btn => {
   btn.addEventListener('click', () => {
     categoryButtons.forEach(b => b.classList.remove('active'));
@@ -97,8 +123,7 @@ function applyFilter() {
   } else {
     filteredArticles = allArticles.filter(article => {
       const cat = (article.category || '').toLowerCase();
-      const target = currentCategory.toLowerCase();
-      return cat.includes(target);
+      return cat.includes(currentCategory.toLowerCase());
     });
   }
   activeFilterBadge.textContent = currentCategory;
@@ -106,14 +131,17 @@ function applyFilter() {
 }
 
 function openModal(article) {
+  const iconClass = getCategoryIcon(article.category);
+  modalIcon.innerHTML = `<i class="fa-solid ${iconClass}"></i>`;
   modalCategory.textContent = article.category || 'Allgemein';
   modalSource.textContent = article.originalLang === 'en'
     ? `${article.source} (übersetzt)`
     : article.source;
+  modalDate.textContent = formatDateTime(article.publishedAt);
   modalTitle.textContent = article.honestTitle;
-  modalSummary.textContent = article.summary;
+  modalSummary.textContent = article.detailedSummary || article.summary;
   modalLink.href = article.originalUrl;
-  modalLink.textContent = `Originalartikel bei ${article.source} öffnen ↗`;
+  modalLink.innerHTML = `Originalartikel bei ${article.source} öffnen <i class="fa-solid fa-arrow-up-right-from-square"></i>`;
   modal.showModal();
 }
 
@@ -134,29 +162,36 @@ function renderPage() {
   const pageArticles = filteredArticles.slice(start, start + ARTICLES_PER_PAGE);
 
   if (!pageArticles.length) {
-    pageGrid.innerHTML = `<p class="status-text">In diesem Ressort gibt es aktuell noch keine Artikel.</p>`;
+    pageGrid.innerHTML = '<p class="status-text">In diesem Ressort gibt es aktuell noch keine Artikel.</p>';
     return;
   }
 
   pageGrid.innerHTML = '';
   for (const article of pageArticles) {
+    const iconClass = getCategoryIcon(article.category);
     const el = document.createElement('div');
     el.className = 'article-item';
     el.innerHTML = `
-      <div class="card-meta">
-        <span class="badge">${article.category || 'Allgemein'}</span>
-        <span class="source">${article.source}</span>
+      <div class="icon-tile">
+        <i class="fa-solid ${iconClass}"></i>
       </div>
-      <h2>${article.honestTitle}</h2>
-      <p class="article-excerpt">${article.summary}</p>
-      <div class="article-date">${formatDate(article.publishedAt)}</div>
+      <div class="article-body">
+        <div class="card-meta">
+          <span class="badge">${article.category || 'Allgemein'}</span>
+          <span class="source">${article.source}</span>
+        </div>
+        <h2>${article.honestTitle}</h2>
+        <p class="article-excerpt">${article.summary}</p>
+        <div class="article-date">
+          <i class="fa-regular fa-clock"></i> ${formatDateTime(article.publishedAt)}
+        </div>
+      </div>
     `;
     el.addEventListener('click', () => openModal(article));
     pageGrid.appendChild(el);
   }
 }
 
-// Umblätter-Animation
 function turnPage(direction) {
   const totalPages = Math.max(1, Math.ceil(filteredArticles.length / ARTICLES_PER_PAGE));
   const nextPage = currentPage + direction;
@@ -172,20 +207,18 @@ function turnPage(direction) {
     sheet.classList.remove(animClass);
     isTurning = false;
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, 260);
+  }, 240);
 }
 
 prevBtn.addEventListener('click', () => turnPage(-1));
 nextBtn.addEventListener('click', () => turnPage(1));
 
-// Pfeiltasten am PC
 document.addEventListener('keydown', (e) => {
   if (modal.open || sideMenu.classList.contains('open')) return;
   if (e.key === 'ArrowRight') turnPage(1);
   if (e.key === 'ArrowLeft') turnPage(-1);
 });
 
-// Wischen (Swipe) auf dem Handy
 let touchStartX = 0;
 sheet.addEventListener('touchstart', (e) => {
   touchStartX = e.changedTouches[0].screenX;
@@ -198,7 +231,6 @@ sheet.addEventListener('touchend', (e) => {
   }
 }, { passive: true });
 
-// Daten laden
 async function loadNews() {
   try {
     const res = await fetch('./data/news.json?t=' + Date.now());
