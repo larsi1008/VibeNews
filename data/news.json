@@ -1,1 +1,156 @@
-[]
+[
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "Apple entwickelt KI-Agenten zur automatisierten Aufgabenbearbeitung auf dem iPhone",
+    "summary": "Apple arbeitet an künstlicher Intelligenz in Form von Agenten, die komplexe Aufgaben direkt auf dem Smartphone ausführen können. Damit soll die Funktionalität des Sprachassistenten Siri spürbar erweitert werden.",
+    "category": "Tech",
+    "originalUrl": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
+    "publishedAt": "2026-12-20T15:03:01.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Tesla plant Werkserweiterung in Grünheide und Schaffung Tausender Arbeitsplätze",
+    "summary": "Das Tesla-Werk in Grünheide soll für die Produktion autonomer Cybercabs erweitert werden. Im Zuge dieser Umstrukturierung sind Tausende zusätzliche Arbeitsplätze in der Region geplant.",
+    "category": "Tech",
+    "originalUrl": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
+    "publishedAt": "2026-12-20T14:33:02.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "Österreichisches Verfassungsgericht kippt Regelung zur umfassenden Messenger-Überwachung",
+    "summary": "Der Verfassungsgerichtshof in Wien hat die gesetzlichen Grundlagen zur sogenannten Messenger-Überwachung durch Behörden aufgehoben. Staatliche Malware darf damit künftig nur noch unter deutlich strengeren und enger gefassten Bedingungen eingesetzt werden.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-20T14:19:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "Genehmigung für Großbatterienspeicher mit 4 GWh in Markgröningen erteilt",
+    "summary": "In Süddeutschland entsteht ein großer Batteriespeicher mit einer Kapazität von 4 GWh. ADS-TEC Energy hat dafür die offizielle Genehmigung erhalten.",
+    "category": "Umwelt",
+    "originalUrl": "https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html",
+    "publishedAt": "2026-12-20T13:21:01.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Tesla plant den Ausbau der Gigafactory für die Produktion des Cybercab",
+    "summary": "Tesla bereitet die Produktion des Cybercabs in seiner Gigafactory vor. Für den dafür notwendigen Ausbau sind umfangreiche Baumaßnahmen sowie die Einstellung zahlreicher neuer Mitarbeiter geplant.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-20T13:13:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Hendrik Wüst wirbt für Kompromiss bei Prüfung eines AfD-Verbots",
+    "summary": "Nordrhein-Westfalens Ministerpräsident Hendrik Wüst sieht gute Chancen, die unterschiedlichen Positionen zwischen dem Bundesinnenminister und den Ländern bezüglich einer AfD-Verbotsprüfung zusammenzubringen. Im Zentrum steht die Suche nach einem gemeinsamen Weg zur Klärung des Vorgehens, sei es durch eine Arbeitsgruppe oder eine Richter-Kommission.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://rp-online.de/politik/deutschland/afd-verbot-hendrik-wuest-wirbt-fuer-kompromiss_aid-160345921",
+    "publishedAt": "2026-12-20T12:47:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Tagesschau",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Traditionelle Ausbildungsstätte für professionelle Weihnachtsmänner in den USA",
+    "summary": "Seit 90 Jahren werden in den USA Personen in einer speziellen Schule auf die Rolle des Weihnachtsmanns vorbereitet. Auf dem Lehrplan steht dabei weit mehr als nur das korrekte Auftreten und die traditionelle Stimmwiedergabe.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
+    "publishedAt": "2026-12-20T12:38:56.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "Starkes Wachstum von Batteriespeichern in den USA prognostiziert",
+    "summary": "In den kommenden fünf Jahren soll die Kapazität von Batteriespeichern an Rechenzentren und Umspannwerken in den USA massiv steigen. Zusammen dürften diese Anlagen fast eine Terawattstunde an Speicherkapazität erreichen und damit die Energiewende unterstützen.",
+    "category": "Umwelt",
+    "originalUrl": "https://www.golem.de/news/batteriespeicher-speicherboom-in-den-usa-vorhergesagt-2612-216581.html",
+    "publishedAt": "2026-12-20T11:52:02.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Hamminkelner Familie verbindet traditionelle Weihnachtsbeleuchtung mit Spendenaktion",
+    "summary": "Die Familie Buchmann aus Hamminkeln schmückt ihren Hof seit mehreren Jahren mit selbst gebauten Lichtelementen. In diesem Jahr nutzt sie das winterliche Lichtermeer erstmals, um Spenden für das WDR 2 Weihnachtswunder zu sammeln.",
+    "category": "Lokal",
+    "originalUrl": "https://rp-online.de/nrw/staedte/wesel/wdr-2-weihnachtswunder-hamminkelner-familie-sammelt-spenden-mit-lichtermeer_aid-160268877",
+    "publishedAt": "2026-12-20T11:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Neuer Hörtest könnte möglicherweise frühe Indikatoren für schwere Erkrankungen erkennen",
+    "summary": "Neuen Forschungen zufolge könnte ein spezieller Hörtest dabei helfen, potenziell lebensbedrohliche Erkrankungen wie Krebs oder Gehirntumore zu erkennen, bevor andere Symptome auftreten. Laut der entwickelnden Akustikingenieurin kann eine erhöhte Lärmempfindlichkeit als frühes Warnsignal für verschiedene gesundheitliche Probleme dienen.",
+    "category": "Gesundheit",
+    "originalUrl": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+    "publishedAt": "2026-12-19T21:24:54.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Neu entdeckte Handschrift legt nahe, dass Galileo das Vier-Linsen-Teleskop früher als angenommen konzipierte",
+    "summary": "Forscher haben im spanischen Nationalarchiv eine bisher unbekannte Beschreibung aus dem 17. Jahrhundert entdeckt, die Galileo Galilei zugeschrieben wird. Der Fund deutet darauf hin, dass er ein Vier-Linsen-Teleskop Jahrzehnte vor dessen verbreiteter Nutzung in Europa gebaut oder erdacht haben könnte.",
+    "category": "Wissenschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+    "publishedAt": "2026-12-18T16:30:28.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 9,
+    "honestTitle": "Erfolgreiche Auswilderung vom Aussterben bedrohter Orinokrokodile in Kolumbien",
+    "summary": "Kolumbianische Behörden haben 19 ausgewachsene Orinokrokodile in ihrem natürlichen Lebensraum am Orinoko ausgesetzt. Es handelt sich um die erste Wiederansiedlung großer und geschlechtsreifer Tiere dieser stark gefährdeten Reptilienart.",
+    "category": "Umwelt",
+    "originalUrl": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+    "publishedAt": "2026-12-18T14:00:32.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "ScienceDaily",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Entdeckung eines ungewöhnlichen arktischen Bakteriums mit pflanzen- und tierähnlichen Eigenschaften",
+    "summary": "Wissenschaftler haben ein neu identifiziertes Bakterium in der Arktis entdeckt, das Photosynthese und tierähnliche Stoffwechselwege kombiniert. Genetische Hinweise deuten darauf hin, dass es Sonnenlicht nutzt und mithilfe von Aceton Kohlendioxid bindet, was ihm das Überleben in nährstoffarmen Gewässern ermöglicht.",
+    "category": "Wissenschaft",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+    "publishedAt": "2026-12-17T12:15:25.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "ScienceDaily",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Uralte Meereswürmer geben Einblicke in die frühe Evolution der Tiere",
+    "summary": "Wissenschaftler haben außergewöhnlich gut erhaltene Genome fossiler Meereswürmer untersucht, die vor rund 540 Millionen Jahren lebten. Diese Entdeckungen in der DNA werfen ein neues Licht darauf, wie genetische Veränderungen die Evolution vorangetrieben haben.",
+    "category": "Wissenschaft",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+    "publishedAt": "2026-12-17T11:43:09.000Z"
+  }
+]
