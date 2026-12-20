@@ -1,6 +1,102 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "NASA veröffentlicht astronomische Aufnahmen von sternbildenden Regionen mit weihnachtlichen Motiven",
+    "summary": "Das Chandra-Teleskop der NASA präsentiert eine festliche Sammlung von Aufnahmen, die kosmische Strukturen in Form von Engeln, Rentieren und Weihnachtsbäumen zeigen.",
+    "detailedSummary": "Die US-Raumfahrtbehörde NASA hat eine neue Serie von Teleskopaufnahmen veröffentlicht, die vier verschiedene sternbildende Regionen im Universum zeigen. Die detailreichen Bilder, die unter anderem mit dem Chandra-Röntgenteleskop aufgenommen wurden, ähneln aufgrund ihrer visuellen Beschaffenheit bekannten weihnachtlichen Motiven. Darunter befinden sich Formationen, die an einen Schneefang, ein Rentier mit roter Nase sowie an geschmückte Weihnachtsbäume erinnern. Diese Veröffentlichung verbindet astronomische Forschung mit einer humorvollen und kreativen Perspektive auf das Weltall. Solche visuellen Highlights tragen dazu bei, das öffentliche Interesse an der Weltraumforschung und Astronomie zu fördern.",
+    "category": "Wissenschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+    "publishedAt": "2026-12-20T19:26:50.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Kult-Horror-Datingsimulation ab sofort im Xbox Game Pass verfügbar",
+    "summary": "Das für seine intensive Horror-Atmosphäre bekannte Spiel ist ab sofort für Abonnenten des Xbox Game Pass verfügbar.",
+    "detailedSummary": "Der von Fans und Kritikern geschätzte Kulttitel verbindet Elemente einer Datingsimulation mit intensivem psychologischen Horror. Bislang war das Spiel nur eingeschränkt zugänglich, doch durch die Aufnahme in den Xbox Game Pass wird es nun einem deutlich größeren Publikum geöffnet. Für Liebhaber ungewöhnlicher Videospielkonzepte und anspruchsvoller Genrekombinationen stellt dies eine erfreuliche Erweiterung des Spielekatalogs dar. Das Spiel zeichnet sich durch seine unkonventionelle Erzählweise aus, die Genregrenzen überschreitet. Der Zugriff über den bestehenden Abonnementdienst erleichtert vielen Spielerinnen und Spielern den unkomplizierten Einstieg.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
+    "publishedAt": "2026-12-20T19:00:17.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Harvard-Studie: Regelmäßiger Verzehr von Walnüssen senkt das Diabetes-Risiko",
+    "summary": "Neue Forschungsarbeiten der Harvard-Universität zeigen, dass Walnüsse nicht nur das Herz schützen, sondern auch das Diabetes-Risiko senken können.",
+    "detailedSummary": "Walnüsse sind bereits länger dafür bekannt, den Cholesterinspiegel zu senken, die Herzgesundheit zu fördern und möglicherweise das Alzheimer-Risiko zu verringern. Nun fügt eine aktuelle Studie der Harvard-Universität dem eine weitere positive Eigenschaft hinzu. Demnach kann der regelmäßige Verzehr der Baumnüsse das Risiko für die Entstehung von Diabetes senken. Verantwortlich dafür sind laut den Forschern bestimmte Darmmikroben, die durch das Essen der Nüsse angeregt werden. Diese wissenschaftliche Erkenntnis unterstreicht den gesundheitlichen Nutzen einer gezielten Ernährung für die Prävention chronischer Krankheiten.",
+    "category": "Gesundheit",
+    "originalUrl": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+    "publishedAt": "2026-12-20T17:21:55.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Erhalt der Spielhallenkultur: Initiative widmet sich der Bewahrung von Arcade-Klassikern",
+    "summary": "David Bishop von Atlas Arcadia spricht im Interview über die Bedeutung und den Erhalt der Arcade-Kultur aus den 1990er- und 2000er-Jahren.",
+    "detailedSummary": "Der Mitgründer von Atlas Arcadia, David Bishop, hat in einem Interview mit Polygon über die Bemühungen gesprochen, die einstige Spielhallenkultur der 1990er- und 2000er-Jahre zu bewahren. Dabei geht es um den Erhalt von klassischen Spielautomaten und der damit verbundenen sozialen Gaming-Kultur, die in den letzten Jahrzehnten stark zurückgegangen ist. Die Initiative zeigt, dass historische Videospiel-Hardware und die dazugehörigen Orte als Kulturgut geschätzt und für kommende Generationen zugänglich gemacht werden sollen. Dies ist eine erfreuliche Entwicklung für Liebhaber der Mediengeschichte und des interaktiven Entertainments, da ein wichtiger Teil der digitalen Popkultur vor dem Vergessen bewahrt wird.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/",
+    "publishedAt": "2026-12-20T17:00:17.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "Meta veröffentlicht neues offenes KI-Modell Muse Glimmer 1.5 für die lokale Programmierunterstützung",
+    "summary": "Meta hat mit Muse Glimmer 1.5 ein neues, offenes KI-Modell vorgestellt, das lokal ausgeführt werden kann und besonders beim Coden starke Leistungen zeigt.",
+    "detailedSummary": "Das Technologieunternehmen Meta hat sein neues KI-Modell Muse Glimmer 1.5 veröffentlicht, das speziell für die lokale Nutzung entwickelt wurde. Das Modell zeichnet sich durch eine überzeugende Leistung bei Programmieraufgaben aus, weist jedoch bei reinem Faktenwissen noch gewisse Schwächen auf. Da es sich um ein offenes Modell handelt, erhalten Entwickler weltweit die Möglichkeit, es lokal zu betreiben und für ihre spezifischen Bedürfnisse anzupassen. Dies fördert die Transparenz und Zugänglichkeit im Bereich der Künstlichen Intelligenz. Der Fortschritt stärkt die lokale Datenverarbeitung und bietet Programmierern ein nützliches Werkzeug für den Alltag.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-20T16:35:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Anime-Serie Dan Da Dan erhält 2028 einen Kinofilm und eine dritte Staffel",
+    "summary": "Die erfolgreiche Anime-Reihe Dan Da Dan wird fortgesetzt: Vor der Veröffentlichung des ersten Kinofilms im Jahr 2028 erscheint zunächst eine dritte Staffel.",
+    "detailedSummary": "Das beliebte Anime-Franchise Dan Da Dan steht vor einer deutlichen Erweiterung seines Medienangebots. Laut aktuellen Berichten ist neben der offiziellen Bestätigung eines abendfüllenden Kinofilms für das Jahr 2028 auch die Produktion einer dritten Staffel geplant. Diese soll in der zeitlichen Abfolge noch vor dem Filmpremiere ausgestrahlt werden. Für Fans und Anhänger der Serie bedeutet dies eine verlässliche und kontinuierliche Fortführung der Geschichte in den kommenden Jahren. Solche kontinuierlichen Produktionen stärken die Prämienqualität im Bereich der Animationsmedien und bieten dem Publikum langfristige Unterhaltung.",
+    "category": "Media",
+    "originalUrl": "https://www.polygon.com/dan-da-dan-movie-season-3/",
+    "publishedAt": "2026-12-20T16:21:15.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Tägliche kostenlose Computerspiele im Epic Games Store bis Jahresende",
+    "summary": "Der Epic Games Store verschenkt im Rahmen seiner jährlichen Feiertagsaktion bis zum Jahresende jeden Tag ein neues PC-Spiel.",
+    "detailedSummary": "Spielerinnen und Spieler weltweit haben derzeit die Möglichkeit, täglich ein neues, kostenloses Computerspiel über den Epic Games Store zu erhalten. Diese etablierte Tradition bietet eine einfache und zugängliche Gelegenheit, die eigene digitale Spielesammlung ohne finanzielle Kosten zu erweitern. Die Aktion läuft noch bis zum Ende des Jahres und umfasst eine wechselnde Auswahl an Titeln. Solche Angebote tragen dazu bei, den Zugang zu digitaler Unterhaltung für ein breiteres Publikum zu erleichtern.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
+    "publishedAt": "2026-12-20T16:10:23.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Fortsetzung der Anime-Serie „Chainsaw Man“ für nächsten Sommer angekündigt",
+    "summary": "Die erfolgreiche Anime-Adaption von „Chainsaw Man“ wird im kommenden Sommer mit dem „Assassins Arc“ fortgesetzt.",
+    "detailedSummary": "Fans der bekannten Anime-Serie „Chainsaw Man“ können sich auf Nachschub freuen, denn die Veröffentlichung des nächsten Handlungsbogens wurde für den kommenden Sommer angekündigt. Der sogenannte „Assassins Arc“ adaptiert einen der beliebten Abschnitte der gleichnamigen Manga-Vorlage. Die Ankündigung sorgt in der Fangemeinde für große Vorfreude auf die Fortsetzung der audiovisuellen Umsetzung. Damit erhalten Zuschauer bald Einblicke in die Weiterentwicklung der erzählten Geschichte. Solche Veröffentlichungen tragen zur Vielfalt und zum Angebot im Bereich der modernen Medienunterhaltung bei.",
+    "category": "Media",
+    "originalUrl": "https://www.polygon.com/chainsaw-man-assassins-arc-release-window/",
+    "publishedAt": "2026-12-20T15:43:05.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "Golem.de",
     "originalLang": "de",
     "score": 8,
@@ -79,6 +175,18 @@
     "publishedAt": "2026-12-20T13:13:00.000Z"
   },
   {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Hendrik Wüst wirbt für Kompromiss bei Prüfung eines AfD-Verbots",
+    "summary": "Nordrhein-Westfalens Ministerpräsident Hendrik Wüst sieht gute Chancen, die unterschiedlichen Positionen von Bund und Ländern bei der Prüfung eines AfD-Verbotsverfahrens zusammenzuführen.",
+    "detailedSummary": "In der Debatte über das genaue Vorgehen bei einer möglichen Prüfung eines AfD-Verbotsverfahrens gibt es zwischen Bundesinnenminister Alexander Dobrindt und den Bundesländern bisher keine Einigkeit. Während die Methoden zwischen einer Arbeitsgruppe und einer Richter-Kommission diskutiert werden, schlägt NRW-Ministerpräsident Hendrik Wüst einen konstruktiven Kompromiss vor. Er zeigt sich zuversichtlich, dass die verschiedenen Positionen erfolgreich zusammengeführt werden können. Dies gilt als konstruktiver Schritt, um in einer komplexen politischen Frage einen gemeinsamen und sachorientierten Konsens zu finden.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://rp-online.de/politik/deutschland/afd-verbot-hendrik-wuest-wirbt-fuer-kompromiss_aid-160345921",
+    "publishedAt": "2026-12-20T12:47:00.000Z"
+  },
+  {
     "id": "aHR0cHM6Ly9wYXJr",
     "source": "Rheinische Post",
     "originalLang": "de",
@@ -113,6 +221,18 @@
     "publishedAt": "2026-12-20T11:52:02.000Z"
   },
   {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Hamminkelner Familie sammelt mit aufwendigem Weihnachts-Lichtermeer Spenden",
+    "summary": "Die Familie Buchmann aus Hamminkeln schmückt ihren Hof traditionell mit selbst gebauten Lichtelementen und verbindet dies in diesem Jahr mit einer Spendenaktion für das WDR 2 Weihnachtswunder.",
+    "detailedSummary": "Seit mehreren Jahren verwandelt die Familie Buchmann ihr Anwesen in Hamminkeln in ein großes Lichtermeer aus selbst konstruierten Elementen, das in der Nachbarschaft viel Zuspruch findet. In diesem Jahr hat die Familie beschlossen, diese lieb gewonnene Tradition mit einem guten Zweck zu verknüpfen und Spenden für das WDR 2 Weihnachtswunder zu sammeln. Damit zeigt die Aktion, wie privates Engagement und jahrelange handwerkliche Hingabe erfolgreich mit gesellschaftlicher Hilfe verbunden werden können. Die Resonanz auf das geschmückte Anwesen und die Spendenbereitschaft spiegeln den Zusammenhalt und die Hilfsbereitschaft in der Region während der Adventszeit wider.",
+    "category": "Lokal",
+    "originalUrl": "https://rp-online.de/nrw/staedte/wesel/wdr-2-weihnachtswunder-hamminkelner-familie-sammelt-spenden-mit-lichtermeer_aid-160268877",
+    "publishedAt": "2026-12-20T11:00:00.000Z"
+  },
+  {
     "id": "aHR0cHM6Ly9wYXJr",
     "source": "Rheinische Post",
     "originalLang": "de",
@@ -123,6 +243,18 @@
     "category": "Lokal",
     "originalUrl": "https://park.rp-online.de/nrw/staedte/wesel/wdr-2-weihnachtswunder-hamminkelner-familie-sammelt-spenden-mit-lichtermeer_aid-160268877",
     "publishedAt": "2026-12-20T11:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "IGN",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Riftbound-Entwickler kündigen Balance-Anpassungen für das zweite Jahr an",
+    "summary": "Das Entwicklerteam des Sammelkartenspiels Riftbound plant für das zweite Jahr gezielte Anpassungen der Kartenbalance. Dabei sollen die Lehren aus dem ersten Jahr einfließen, um das Verhältnis von Energiekosten und Stärke zu optimieren.",
+    "detailedSummary": "Das Entwicklerteam hinter dem League-of-Legends-Sammelkartenspiel Riftbound hat angekündigt, im kommenden zweiten Jahr Anpassungen am Spieldesign vorzunehmen. Grundlage dafür sind die gesammelten Erfahrungen und Erkenntnisse aus dem ersten Jahr nach der Veröffentlichung. Im Fokus stehen dabei insbesondere die Balance der Legenden sowie das Verhältnis zwischen den Energiekosten von Einheiten und deren tatsächlicher Stärke. Solche kontinuierlichen Weiterentwicklungen und auf Spielerfeedback basierenden Optimierungen tragen zu einem faireren und ausgeglicheneren Spielerlebnis bei. Für die Community bedeutet dies eine langfristig stabile und durchdachte Weiterentwicklung ihres bevorzugten Kartenspiels.",
+    "category": "Gaming",
+    "originalUrl": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+    "publishedAt": "2026-12-20T01:12:36.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
