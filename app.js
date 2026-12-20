@@ -1,8 +1,8 @@
 // === EINSTELLUNGEN ===
-const INITIAL_BATCH = 10;        // Start-Anzahl Artikel
-const SCROLL_BATCH = 10;         // Wie viele beim Scrollen nachgeladen werden
+const INITIAL_BATCH = 5;         // Start-Anzahl Artikel (so musst du direkt angenehm scrollen)
+const SCROLL_BATCH = 5;          // Wie viele beim Scrollen nachgeladen werden
 const ARTICLES_PER_PAGE = 50;    // Ab 50 Artikeln kommt der "Nächste Seite"-Button
-const UPDATE_INTERVAL_HOURS = 1; // 1 = jede Stunde, 3 = alle 3 Stunden (passend zu update.yml)
+const UPDATE_INTERVAL_HOURS = 1; // 1 = jede Stunde, 3 = alle 3 Stunden
 const NEW_BADGE_HOURS = 3;       // Wie lange ein Artikel das "NEU"-Banner trägt
 // =====================
 
@@ -18,12 +18,17 @@ const CATEGORY_ICONS = {
   media: 'fa-film'
 };
 
-function getCategoryIcon(category) {
+function getCategoryKey(category) {
   const key = (category || '').toLowerCase();
-  for (const [name, iconClass] of Object.entries(CATEGORY_ICONS)) {
-    if (key.includes(name)) return iconClass;
+  for (const name of Object.keys(CATEGORY_ICONS)) {
+    if (key.includes(name)) return name;
   }
-  return 'fa-newspaper';
+  return 'allgemein';
+}
+
+function getCategoryIcon(category) {
+  const key = getCategoryKey(category);
+  return CATEGORY_ICONS[key] || 'fa-newspaper';
 }
 
 function isNewArticle(isoString) {
@@ -81,7 +86,6 @@ editionDate.textContent = new Date().toLocaleDateString('de-DE', {
   year: 'numeric'
 });
 
-// Live-Countdown bis zum nächsten Cronjob-Lauf (volle Stunde UTC)
 function updateCountdown() {
   const now = new Date();
   const next = new Date(now);
@@ -221,7 +225,18 @@ modal.addEventListener('click', (e) => {
   if (e.target === modal) modal.close();
 });
 
+// Reveal-Animation beim Scrollen
+const revealObserver = new IntersectionObserver((entries) => {
+  for (const entry of entries) {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('revealed');
+      revealObserver.unobserve(entry.target);
+    }
+  }
+}, { threshold: 0.08 });
+
 function createArticleCard(article) {
+  const catKey = getCategoryKey(article.category);
   const iconClass = getCategoryIcon(article.category);
   const newBadgeHtml = isNewArticle(article.publishedAt)
     ? '<span class="new-badge">Neu</span>'
@@ -229,6 +244,7 @@ function createArticleCard(article) {
 
   const el = document.createElement('div');
   el.className = 'article-item';
+  el.setAttribute('data-cat', catKey);
   el.innerHTML = `
     <div class="icon-tile">
       <i class="fa-solid ${iconClass}"></i>
@@ -247,6 +263,7 @@ function createArticleCard(article) {
     </div>
   `;
   el.addEventListener('click', () => openModal(article));
+  revealObserver.observe(el);
   return el;
 }
 
@@ -262,14 +279,13 @@ function updateControls() {
   pageIndicator.textContent = `Seite ${currentPage + 1} von ${totalPages}`;
 
   if (loadedOnPage < pageArticles.length) {
-    scrollStatus.textContent = `Zeige ${loadedOnPage} von ${pageArticles.length} Artikeln auf dieser Seite – scrolle für mehr.`;
+    scrollStatus.textContent = `Zeige ${loadedOnPage} von ${pageArticles.length} Artikeln – scrolle weiter für mehr.`;
   } else if (pageArticles.length > 0 && currentPage < totalPages - 1) {
     scrollStatus.textContent = `Alle ${pageArticles.length} Artikel dieser Seite geladen.`;
   } else {
     scrollStatus.textContent = '';
   }
 
-  // Seiten-Bar anzeigen, wenn es mehr als 1 Seite gibt und diese Seite fertig geladen ist
   const showPagination = totalPages > 1 && (loadedOnPage >= pageArticles.length || currentPage > 0);
   paginationBar.hidden = !showPagination;
   prevBtn.disabled = currentPage === 0;
@@ -327,12 +343,12 @@ function goToPage(targetPage) {
 prevBtn.addEventListener('click', () => goToPage(currentPage - 1));
 nextBtn.addEventListener('click', () => goToPage(currentPage + 1));
 
-// Automatisches Nachladen beim Runterscrollen (IntersectionObserver)
+// Nachladen erst, wenn man wirklich ganz nach unten scrollt
 const observer = new IntersectionObserver((entries) => {
   if (entries[0].isIntersecting) {
     appendNextBatch(SCROLL_BATCH);
   }
-}, { rootMargin: '200px' });
+}, { rootMargin: '0px' });
 
 observer.observe(scrollSentinel);
 
