@@ -111,6 +111,7 @@ async function run() {
             score: result.score,
             honestTitle: result.honestTitle,
             summary: result.summary,
+            detailedSummary: result.detailedSummary || result.summary,
             category: result.category || 'Allgemein',
             originalUrl: item.link,
             publishedAt: item.isoDate || new Date().toISOString()
