@@ -6,37 +6,49 @@ import { GoogleGenAI } from '@google/genai';
 const parser = new Parser();
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
-// Hier kannst du später beliebig weitere RSS-Feeds hinzufügen:
+// === DEINE EINSTELLUNGEN ===
+const MIN_SCORE = 7;        // Positivitäts-Skala 1-10 (höher = strenger)
+const MAX_ARTICLES = 30;    // Wie viele Artikel maximal gespeichert werden
+
+// Globale & deutsche Quellen (kannst du beliebig erweitern)
 const FEEDS = [
-  { name: 'Rheinische Post', url: 'https://rp-online.de/feed.rss' },
-  { name: 'Tagesschau', url: 'https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml' }
+  { name: 'Rheinische Post', url: 'https://rp-online.de/feed.rss', lang: 'de' },
+  { name: 'Tagesschau', url: 'https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml', lang: 'de' },
+  { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/feed/', lang: 'en' },
+  { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/all.xml', lang: 'en' }
 ];
+// ===========================
 
 const DATA_FILE = path.join(process.cwd(), 'data', 'news.json');
-const MAX_ARTICLES = 30; // Wie viele positive News maximal gespeichert werden
 
 async function analyzeArticle(sourceName, title, snippet) {
   const prompt = `
-Du bist ein ruhiger, konstruktiver Nachrichten-Redakteur.
-Bewerte diesen Nachrichtenartikel aus der Quelle "${sourceName}".
+Du bist ein ruhiger, sachlicher Nachrichten-Redakteur für eine deutschsprachige, globale Good-News-Seite.
+Bewerte diesen Artikel aus "${sourceName}":
 
 Titel: ${title}
 Kurztext: ${snippet}
 
-Deine Aufgaben:
-1. Ist die Nachricht eindeutig POSITIV, konstruktiv, ermutigend oder beschreibt einen echten Fortschritt (z. B. Medizin, Gesellschaft, Umwelt, Wissenschaft, Alltag)? Keine Kriege, keine Unfälle, keine Skandale, keine negativen Prognosen, kein Clickbait.
-2. Wenn JA: Schreibe einen ehrlichen, sachlichen Titel ohne Clickbait.
-3. Wenn JA: Fasse die Nachricht in 2 bis 3 klaren, ruhigen Sätzen zusammen (nur basierend auf den gegebenen Infos).
+Regeln für die Bewertung:
+- Vergib einen "score" von 1 bis 10 (10 = großer positiver Fortschritt für Menschheit, Medizin, Umwelt, Wissenschaft oder Gesellschaft).
+- AUSSCHLUSSKRITERIEN (setze score auf 1):
+  * Promi-, Klatsch-, Boulevard- oder Entertainment-News
+  * Sport-Ergebnisse, Spielertransfers oder Sportereignisse
+  * Kriege, Unfälle, Verbrechen, Skandale, negative Prognosen
+  * Reine Werbung oder inhaltsleeres Clickbait
 
-Antworte AUSSCHLIESSLICH mit gültigem JSON in diesem Format (ohne Markdown-Codeblöcke):
+Wenn der Artikel potenziell relevant ist (score >= ${MIN_SCORE}):
+- Übersetze und formuliere "honestTitle" auf DEUTSCH: sachlich, ehrlich, ohne Clickbait.
+- Übersetze und fasse "summary" auf DEUTSCH in 2 bis 3 klaren, ruhigen Sätzen zusammen (nur basierend auf den gegebenen Infos).
+- Vergib eine kurze deutsche Kategorie (z. B. Gesundheit, Wissenschaft, Umwelt, Gesellschaft, Technik).
+
+Antworte AUSSCHLIESSLICH mit gültigem JSON (ohne Markdown-Codeblöcke):
 {
-  "isPositive": true,
-  "honestTitle": "Sachlicher Titel hier",
-  "summary": "Kurze Zusammenfassung hier",
-  "category": "Gesundheit"
+  "score": 8,
+  "honestTitle": "Sachlicher deutscher Titel",
+  "summary": "Kurze deutsche Zusammenfassung.",
+  "category": "Wissenschaft"
 }
-Wenn die Nachricht nicht positiv ist, gib zurück:
-{ "isPositive": false }
 `;
 
   try {
@@ -48,16 +60,14 @@ Wenn die Nachricht nicht positiv ist, gib zurück:
       }
     });
 
-    const text = response.text.trim();
-    return JSON.parse(text);
+    return JSON.parse(response.text.trim());
   } catch (err) {
     console.error(`Fehler bei der KI-Analyse für "${title}":`, err.message);
-    return { isPositive: false };
+    return { score: 0 };
   }
 }
 
 async function run() {
-  // Bestehende News laden, damit wir nichts doppelt abfragen
   let existingNews = [];
   if (fs.existsSync(DATA_FILE)) {
     existingNews = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
@@ -70,9 +80,7 @@ async function run() {
     try {
       console.log(`Lese Feed: ${feedSource.name}...`);
       const feed = await parser.parseURL(feedSource.url);
-
-      // Wir prüfen pro Lauf immer die 8 neuesten Artikel pro Quelle (spart API-Kontingent)
-      const latestItems = feed.items.slice(0, 8);
+      const latestItems = feed.items.slice(0, 6); // 6 neueste pro Feed
 
       for (const item of latestItems) {
         if (!item.link || existingUrls.has(item.link)) continue;
@@ -82,11 +90,13 @@ async function run() {
 
         const result = await analyzeArticle(feedSource.name, item.title, snippet);
 
-        if (result.isPositive && result.honestTitle && result.summary) {
-          console.log(`  -> POSITIV: ${result.honestTitle}`);
+        if (result.score >= MIN_SCORE && result.honestTitle && result.summary) {
+          console.log(`  -> PASS (${result.score}/10): ${result.honestTitle}`);
           newPositiveArticles.push({
             id: Buffer.from(item.link).toString('base64').slice(0, 16),
             source: feedSource.name,
+            originalLang: feedSource.lang,
+            score: result.score,
             honestTitle: result.honestTitle,
             summary: result.summary,
             category: result.category || 'Allgemein',
@@ -96,7 +106,7 @@ async function run() {
           existingUrls.add(item.link);
         }
 
-        // Kurze Pause (1 Sekunde), damit wir das kostenlose API-Limit nicht reißen
+        // Kurze Pause, um das kostenlose API-Limit zu schonen
         await new Promise(resolve => setTimeout(resolve, 1000));
       }
     } catch (err) {
@@ -104,7 +114,6 @@ async function run() {
     }
   }
 
-  // Neue Artikel nach oben sortieren und Liste auf MAX_ARTICLES begrenzen
   const updatedNews = [...newPositiveArticles, ...existingNews]
     .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
     .slice(0, MAX_ARTICLES);
