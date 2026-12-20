@@ -1,22 +1,24 @@
 // === EINSTELLUNGEN ===
-const INITIAL_BATCH = 5;         // Start-Anzahl Artikel (so musst du direkt angenehm scrollen)
-const SCROLL_BATCH = 5;          // Wie viele beim Scrollen nachgeladen werden
-const ARTICLES_PER_PAGE = 50;    // Ab 50 Artikeln kommt der "Nächste Seite"-Button
-const UPDATE_INTERVAL_HOURS = 1; // 1 = jede Stunde, 3 = alle 3 Stunden
-const NEW_BADGE_HOURS = 3;       // Wie lange ein Artikel das "NEU"-Banner trägt
+const INITIAL_BATCH = 5;
+const SCROLL_BATCH = 5;
+const ARTICLES_PER_PAGE = 50;
+const UPDATE_INTERVAL_HOURS = 1;
+const NEW_BADGE_HOURS = 3;
 // =====================
 
-const CATEGORY_ICONS = {
-  lokal: 'fa-location-dot',
-  politik: 'fa-landmark',
-  gesundheit: 'fa-heart-pulse',
-  wissenschaft: 'fa-flask',
-  umwelt: 'fa-leaf',
-  gesellschaft: 'fa-people-group',
-  tech: 'fa-microchip',
-  gaming: 'fa-gamepad',
-  media: 'fa-film'
-};
+const AVAILABLE_TOPICS = [
+  { key: 'lokal',        label: 'Lokale News',  icon: 'fa-location-dot' },
+  { key: 'politik',      label: 'Politik',      icon: 'fa-landmark' },
+  { key: 'gesundheit',   label: 'Gesundheit',   icon: 'fa-heart-pulse' },
+  { key: 'wissenschaft', label: 'Wissenschaft', icon: 'fa-flask' },
+  { key: 'umwelt',       label: 'Umwelt',       icon: 'fa-leaf' },
+  { key: 'gesellschaft', label: 'Gesellschaft', icon: 'fa-people-group' },
+  { key: 'tech',         label: 'Tech',         icon: 'fa-microchip' },
+  { key: 'gaming',       label: 'Gaming',       icon: 'fa-gamepad' },
+  { key: 'media',        label: 'Media',        icon: 'fa-film' }
+];
+
+const CATEGORY_ICONS = Object.fromEntries(AVAILABLE_TOPICS.map(t => [t.key, t.icon]));
 
 function getCategoryKey(category) {
   const key = (category || '').toLowerCase();
@@ -27,8 +29,7 @@ function getCategoryKey(category) {
 }
 
 function getCategoryIcon(category) {
-  const key = getCategoryKey(category);
-  return CATEGORY_ICONS[key] || 'fa-newspaper';
+  return CATEGORY_ICONS[getCategoryKey(category)] || 'fa-newspaper';
 }
 
 function isNewArticle(isoString) {
@@ -37,9 +38,14 @@ function isNewArticle(isoString) {
   return ageMs >= 0 && ageMs <= NEW_BADGE_HOURS * 60 * 60 * 1000;
 }
 
+// Gespeicherte Themen laden (null = erster Besuch!)
+const storedTopicsRaw = localStorage.getItem('news-selected-topics');
+let selectedTopics = storedTopicsRaw ? JSON.parse(storedTopicsRaw) : AVAILABLE_TOPICS.map(t => t.key);
+let draftTopics = new Set(selectedTopics);
+
 let allArticles = [];
 let filteredArticles = [];
-let currentCategory = 'Alle';
+let currentCategory = 'Mein Feed';
 let currentPage = 0;
 let loadedOnPage = 0;
 
@@ -64,11 +70,18 @@ const menuClose = document.getElementById('menu-close');
 const sideMenu = document.getElementById('side-menu');
 const menuBackdrop = document.getElementById('menu-backdrop');
 const categoryButtons = document.querySelectorAll('#category-list button');
-const hidePoliticsToggle = document.getElementById('hide-politics-toggle');
+const openTopicsBtn = document.getElementById('open-topics-btn');
 const mutedWordsInput = document.getElementById('muted-words-input');
 const themeToggle = document.getElementById('theme-toggle');
 
-// Modal
+// Themen-Modal
+const topicsModal = document.getElementById('topics-modal');
+const topicsClose = document.getElementById('topics-close');
+const topicsGrid = document.getElementById('topics-grid');
+const topicsSelectAll = document.getElementById('topics-select-all');
+const topicsSave = document.getElementById('topics-save');
+
+// Artikel-Modal
 const modal = document.getElementById('article-modal');
 const modalClose = document.getElementById('modal-close');
 const modalIcon = document.getElementById('modal-icon');
@@ -157,24 +170,69 @@ themeToggle.addEventListener('click', () => {
   updateThemeButton(next);
 });
 
-// Persönliche Filter
-let hidePolitics = localStorage.getItem('news-hide-politics') === 'true';
-let mutedWordsRaw = localStorage.getItem('news-muted-words') || '';
-hidePoliticsToggle.checked = hidePolitics;
-mutedWordsInput.value = mutedWordsRaw;
+// Themen-Auswahlfenster (Onboarding & Bearbeiten)
+function renderTopicsGrid() {
+  topicsGrid.innerHTML = '';
+  for (const topic of AVAILABLE_TOPICS) {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'topic-chip' + (draftTopics.has(topic.key) ? ' selected' : '');
+    chip.setAttribute('data-cat', topic.key);
+    chip.innerHTML = `<i class="fa-solid ${topic.icon}"></i><span>${topic.label}</span>`;
+    chip.addEventListener('click', () => {
+      if (draftTopics.has(topic.key)) {
+        draftTopics.delete(topic.key);
+      } else {
+        draftTopics.add(topic.key);
+      }
+      chip.classList.toggle('selected');
+    });
+    topicsGrid.appendChild(chip);
+  }
+}
 
-hidePoliticsToggle.addEventListener('change', () => {
-  hidePolitics = hidePoliticsToggle.checked;
-  localStorage.setItem('news-hide-politics', hidePolitics);
+function openTopicsModal() {
+  draftTopics = new Set(selectedTopics);
+  renderTopicsGrid();
+  topicsModal.showModal();
+}
+
+openTopicsBtn.addEventListener('click', () => {
+  closeMenu();
+  openTopicsModal();
+});
+
+topicsClose.addEventListener('click', () => topicsModal.close());
+topicsModal.addEventListener('click', (e) => {
+  if (e.target === topicsModal) topicsModal.close();
+});
+
+topicsSelectAll.addEventListener('click', () => {
+  draftTopics = new Set(AVAILABLE_TOPICS.map(t => t.key));
+  renderTopicsGrid();
+});
+
+topicsSave.addEventListener('click', () => {
+  selectedTopics = Array.from(draftTopics);
+  localStorage.setItem('news-selected-topics', JSON.stringify(selectedTopics));
+  topicsModal.close();
+
+  // Direkt auf "Mein Feed" wechseln
+  currentCategory = 'Mein Feed';
+  categoryButtons.forEach(b => b.classList.toggle('active', b.dataset.category === 'Mein Feed'));
   resetAndRender();
 });
 
+// Stummgeschaltete Begriffe
+let mutedWordsRaw = localStorage.getItem('news-muted-words') || '';
+mutedWordsInput.value = mutedWordsRaw;
 mutedWordsInput.addEventListener('input', () => {
   mutedWordsRaw = mutedWordsInput.value;
   localStorage.setItem('news-muted-words', mutedWordsRaw);
   resetAndRender();
 });
 
+// Kategorie-Wechsel im Menü
 categoryButtons.forEach(btn => {
   btn.addEventListener('click', () => {
     categoryButtons.forEach(b => b.classList.remove('active'));
@@ -192,17 +250,26 @@ function applyFilter() {
     .filter(Boolean);
 
   filteredArticles = allArticles.filter(article => {
-    const cat = (article.category || '').toLowerCase();
+    const catKey = getCategoryKey(article.category);
     const text = `${article.honestTitle || ''} ${article.summary || ''} ${article.detailedSummary || ''}`.toLowerCase();
 
-    if (hidePolitics && cat.includes('politik')) return false;
     if (mutedList.some(word => text.includes(word))) return false;
-    if (currentCategory !== 'Alle' && !cat.includes(currentCategory.toLowerCase())) return false;
+
+    if (currentCategory === 'Mein Feed') {
+      return selectedTopics.includes(catKey);
+    }
+
+    if (currentCategory !== 'Alle') {
+      return (article.category || '').toLowerCase().includes(currentCategory.toLowerCase());
+    }
+
     return true;
   });
 
   activeFilterBadge.textContent = currentCategory;
-  sheetSection.textContent = `Ressort: ${currentCategory}`;
+  sheetSection.textContent = currentCategory === 'Mein Feed'
+    ? `Mein Feed (${selectedTopics.length} Themen)`
+    : `Ressort: ${currentCategory}`;
 }
 
 function openModal(article) {
@@ -225,7 +292,6 @@ modal.addEventListener('click', (e) => {
   if (e.target === modal) modal.close();
 });
 
-// Reveal-Animation beim Scrollen
 const revealObserver = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     if (entry.isIntersecting) {
@@ -311,7 +377,10 @@ function renderCurrentPage() {
   loadedOnPage = 0;
 
   if (!pageArticles.length) {
-    pageGrid.innerHTML = '<p class="status-text">In diesem Ressort gibt es aktuell noch keine Artikel.</p>';
+    const emptyMsg = currentCategory === 'Mein Feed' && selectedTopics.length === 0
+      ? 'Du hast noch keine Themen für „Mein Feed“ ausgewählt. Öffne oben links das Menü und klicke auf „Themen anpassen“.'
+      : 'In diesem Ressort gibt es aktuell noch keine Artikel.';
+    pageGrid.innerHTML = `<p class="status-text">${emptyMsg}</p>`;
     scrollStatus.textContent = '';
     paginationBar.hidden = true;
     pageIndicator.textContent = 'Seite 1 von 1';
@@ -343,13 +412,11 @@ function goToPage(targetPage) {
 prevBtn.addEventListener('click', () => goToPage(currentPage - 1));
 nextBtn.addEventListener('click', () => goToPage(currentPage + 1));
 
-// Nachladen erst, wenn man wirklich ganz nach unten scrollt
 const observer = new IntersectionObserver((entries) => {
   if (entries[0].isIntersecting) {
     appendNextBatch(SCROLL_BATCH);
   }
 }, { rootMargin: '0px' });
-
 observer.observe(scrollSentinel);
 
 async function loadNews() {
@@ -358,6 +425,11 @@ async function loadNews() {
     allArticles = await res.json();
     applyFilter();
     renderCurrentPage();
+
+    // Beim allerersten Besuch automatisch das Themen-Auswahlfenster öffnen
+    if (!storedTopicsRaw) {
+      openTopicsModal();
+    }
   } catch (err) {
     pageGrid.innerHTML = '<p class="status-text">Fehler beim Laden der Ausgabe.</p>';
     console.error(err);
