@@ -1,0 +1,38 @@
+name: Positive News aktualisieren
+
+on:
+  schedule:
+    # Läuft alle 3 Stunden automatisch (UTC-Zeit)
+    - cron: '0 */3 * * *'
+  workflow_dispatch: # Erlaubt dir, es jederzeit per Klick manuell zu starten
+
+permissions:
+  contents: write # Darf die aktualisierte news.json ins Repo zurückspeichern
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository laden
+        uses: actions/checkout@v4
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Pakete installieren
+        run: npm install
+
+      - name: News abrufen & mit Gemini filtern
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node fetch-news.js
+
+      - name: Geänderte news.json speichern
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/news.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update positive news" && git push)
