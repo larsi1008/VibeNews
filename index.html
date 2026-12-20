@@ -4,15 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gute Nachrichten – Die ruhige Ausgabe</title>
+  <!-- Font Awesome Icons ("fafa") -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Obere Zeitungsleiste -->
   <header class="masthead">
     <button id="menu-toggle" class="icon-btn" aria-label="Menü öffnen">
-      <span></span>
-      <span></span>
-      <span></span>
+      <i class="fa-solid fa-bars"></i>
     </button>
 
     <div class="masthead-title">
@@ -24,32 +23,36 @@
     <div class="masthead-spacer" id="active-filter-badge">Alle</div>
   </header>
 
-  <!-- Burger-Menü (Seitenleiste) -->
+  <!-- Burger-Menü -->
   <div id="menu-backdrop" class="menu-backdrop" hidden></div>
   <nav id="side-menu" class="side-menu" aria-label="Kategorien und Einstellungen">
     <div class="side-menu-header">
-      <h2>Ressorts filtern</h2>
-      <button id="menu-close" class="close-btn" aria-label="Menü schließen">×</button>
+      <h2>Ressorts</h2>
+      <button id="menu-close" class="close-btn" aria-label="Menü schließen">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
     </div>
 
     <ul id="category-list" class="category-list">
-      <li><button data-category="Alle" class="active">Alle Ausgaben</button></li>
-      <li><button data-category="Lokal">Lokale News</button></li>
-      <li><button data-category="Gesundheit">Gesundheit</button></li>
-      <li><button data-category="Wissenschaft">Wissenschaft</button></li>
-      <li><button data-category="Umwelt">Umwelt</button></li>
-      <li><button data-category="Gesellschaft">Gesellschaft</button></li>
-      <li><button data-category="Tech">Tech</button></li>
-      <li><button data-category="Gaming">Gaming</button></li>
-      <li><button data-category="Media">Media</button></li>
+      <li><button data-category="Alle" class="active"><i class="fa-solid fa-newspaper"></i> Alle Ausgaben</button></li>
+      <li><button data-category="Lokal"><i class="fa-solid fa-location-dot"></i> Lokale News</button></li>
+      <li><button data-category="Gesundheit"><i class="fa-solid fa-heart-pulse"></i> Gesundheit</button></li>
+      <li><button data-category="Wissenschaft"><i class="fa-solid fa-flask"></i> Wissenschaft</button></li>
+      <li><button data-category="Umwelt"><i class="fa-solid fa-leaf"></i> Umwelt</button></li>
+      <li><button data-category="Gesellschaft"><i class="fa-solid fa-people-group"></i> Gesellschaft</button></li>
+      <li><button data-category="Tech"><i class="fa-solid fa-microchip"></i> Tech</button></li>
+      <li><button data-category="Gaming"><i class="fa-solid fa-gamepad"></i> Gaming</button></li>
+      <li><button data-category="Media"><i class="fa-solid fa-film"></i> Media</button></li>
     </ul>
 
     <div class="side-menu-footer">
-      <button id="theme-toggle" class="theme-btn">☀ Hell-Modus aktivieren</button>
+      <button id="theme-toggle" class="theme-btn">
+        <i class="fa-solid fa-sun"></i> Hell-Modus aktivieren
+      </button>
     </div>
   </nav>
 
-  <!-- Die Zeitung mit Umblätter-Bereich -->
+  <!-- Moderne Editorial-Ausgabe -->
   <main class="newspaper-stage">
     <div class="book-viewport">
       <article id="newspaper-sheet" class="newspaper-sheet">
@@ -59,37 +62,53 @@
         </div>
 
         <div id="page-grid" class="page-grid">
-          <p class="status-text">Die Ausgabe wird gedruckt…</p>
+          <p class="status-text">Die Ausgabe wird geladen…</p>
         </div>
 
         <div class="sheet-footer">
-          <button id="prev-page" class="turn-btn" aria-label="Vorherige Seite">← Zurück</button>
-          <span class="swipe-hint">Wischen oder klicken zum Blättern</span>
-          <button id="next-page" class="turn-btn" aria-label="Nächste Seite">Umblättern →</button>
+          <button id="prev-page" class="turn-btn" aria-label="Vorherige Seite">
+            <i class="fa-solid fa-arrow-left"></i> Zurück
+          </button>
+          <span class="swipe-hint">Wischen, klicken oder Pfeiltasten</span>
+          <button id="next-page" class="turn-btn" aria-label="Nächste Seite">
+            Umblättern <i class="fa-solid fa-arrow-right"></i>
+          </button>
         </div>
       </article>
     </div>
   </main>
 
-  <!-- Detail-Modal für den einzelnen Artikel -->
+  <!-- Detail-Modal mit ausführlicher Zusammenfassung -->
   <dialog id="article-modal" class="article-modal">
     <div class="modal-content">
-      <button id="modal-close" class="close-btn modal-close" aria-label="Schließen">×</button>
-      <div class="modal-meta">
-        <span id="modal-category" class="badge"></span>
-        <span id="modal-source" class="source"></span>
+      <button id="modal-close" class="close-btn modal-close" aria-label="Schließen">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-header-row">
+        <div id="modal-icon" class="icon-tile large">
+          <i class="fa-solid fa-newspaper"></i>
+        </div>
+        <div>
+          <div class="modal-meta">
+            <span id="modal-category" class="badge"></span>
+            <span id="modal-source" class="source"></span>
+          </div>
+          <div id="modal-date" class="modal-date"></div>
+        </div>
       </div>
+
       <h2 id="modal-title"></h2>
       <p id="modal-summary" class="modal-summary"></p>
+
       <div class="modal-footer">
         <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="original-link">
-          Originalartikel öffnen ↗
+          Originalartikel öffnen <i class="fa-solid fa-arrow-up-right-from-square"></i>
         </a>
       </div>
     </div>
   </dialog>
 
-  <!-- Footer mit KI-Hinweis & Quellen -->
   <footer class="site-footer">
     <p>
       <strong>Hinweis:</strong> Diese Seite wurde mithilfe von <strong>Gemini (KI)</strong> erstellt.
@@ -98,8 +117,7 @@
     </p>
     <p class="feeds-list">
       <strong>Verwendete Feeds:</strong>
-      Rheinische Post · Tagesschau · Good News Network · ScienceDaily
-      <span id="extra-feeds"></span>
+      Rheinische Post · Tagesschau · Good News Network · ScienceDaily · heise online · Golem.de · GameStar
     </p>
   </footer>
 
