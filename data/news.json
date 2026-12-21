@@ -1,6 +1,78 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Weihnachtlicher Zombie-Musicalfilm auf Streaming-Plattform verfügbar",
+    "summary": "Der Horror-Comedy-Film 'Anna and the Apocalypse' verbindet eine Zombie-Apokalypse mit Elementen eines High-School-Musicals.",
+    "detailedSummary": "Der Film 'Anna and the Apocalypse' bringt ein ungewöhnliches Genre-Crossover auf die Bildschirme, indem er eine weihnachtliche Zombie-Bedrohung mit klassischen Musical-Nummern an einer High School verbindet. Das Werk bietet eine humorvolle und kreative Abwechslung im Bereich des Horror-Komödien-Genres. Nun haben Zuschauer die Möglichkeit, den Film kostenlos über den Streaming-Dienst Pluto TV zu sehen. Dies macht den Titel für Filmfans leicht zugänglich, die nach unkonventioneller Unterhaltung suchen.",
+    "category": "Media",
+    "originalUrl": "https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/",
+    "publishedAt": "2026-12-21T02:00:16.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Am Strand entdeckter menschlicher Unterkiefer stammt offenbar aus Wikingerzeit",
+    "summary": "Ein Spaziergänger hat an einem Küstenbach in Schottland einen historischen menschlichen Unterkiefer entdeckt. Experten vermuten, dass der Fund aus der Wikingerzeit stammt.",
+    "detailedSummary": "Beim Spaziergang mit seinem Hund entdeckte der 66-jährige David Shand am Ufer eines Küstenbachs in Schottland einen menschlichen Unterkiefer mit noch fünf erhaltenen Zähnen. Nach ersten Einschätzungen von Experten könnte das gut erhaltene Knochenfragment aus der Wikingerzeit stammen. Solche historischen Funde bieten Archäologen und Anthropologen wertvolle Einblicke in das Leben und die Geschichte vergangener Epochen in dieser Region. Der Fund bereichert die lokale historische Forschung und verbindet die Gegenwart auf faszinierende Weise mit der Vergangenheit. Weitere wissenschaftliche Untersuchungen sollen nun genau Aufschluss über das Alter und die Herkunft des Kiefers geben.",
+    "category": "Wissenschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+    "publishedAt": "2026-12-20T22:08:26.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Acht erzählerische Videospiele, die sich in einem Abend durchspielen lassen",
+    "summary": "Eine neue Spielempfehlung stellt acht kurze Titel vor, die eine vollständige emotionale Geschichte innerhalb eines Abends erzählen.",
+    "detailedSummary": "Für Menschen mit begrenzter Freizeit kann das Durchspielen moderner, oft dutzende Stunden langer Videospiele eine Hürde darstellen. Der Artikel hebt acht erzählerische Spiele wie 'Florence' und 'Oxenfree' hervor, die kompakte Erlebnisse bieten. Diese Titel ermöglichen es Spielern, eine vollständige und emotionale Geschichte an nur einem Abend zu erleben, ohne einen wochenlangen Zeitaufwand einplanen zu müssen. Dies zeigt, dass das Medium Gaming auch kürzerer Formate bedient, die erzählerisch Tiefe mit zeiteffizientem Konsum verbinden.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/short-story-games-real-life-schedules/",
+    "publishedAt": "2026-12-20T22:00:17.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "PC Gamer",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Publisher Hooded Horse setzt auf Kooperation statt Konkurrenz in der Videospielbranche",
+    "summary": "Der Publisher Hooded Horse vertritt die Ansicht, dass der Erfolg von Nischenspielen der gesamten Branche zugutekommt. Anstatt andere Unternehmen als Konkurrenten zu sehen, setzt man auf gegenseitige Unterstützung.",
+    "detailedSummary": "In der Videospielbranche wird Konkurrenz oft großgeschrieben, doch der Publisher Hooded Horse schlägt einen anderen Ton an. Die Verantwortlichen erklären, dass der Erfolg eines Nischengenres oder eines bestimmten Spiels letztlich allen Entwicklern hilft. Nach dem Prinzip, dass eine steigende Flut alle Boote hebt, profitiert das gesamte Ökosystem von wachsendem Interesse. Diese kooperative Haltung fördert ein positives Miteinander und zeigt, dass wirtschaftlicher Erfolg in der Kreativwirtschaft nicht auf Kosten anderer gehen muss. Solche Ansätze stärken insbesondere kleinere Entwicklerstudios, die oft auf ähnliche Zielgruppen ausgerichtet sind. Es ist ein erfreuliches Zeichen von kollegialem Zusammenhalt in einem wettbewerbsintensiven Markt.",
+    "category": "Gaming",
+    "originalUrl": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+    "publishedAt": "2026-12-20T21:27:12.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Epic Games untersagt das Training von KI-Modellen mit eigenen Produkten",
+    "summary": "Epic Games führt ein neues Modell für den Umgang mit künstlicher Intelligenz ein, untersagt jedoch gleichzeitig die Nutzung seiner eigenen Produkte für das Training von KI-Technologien.",
+    "detailedSummary": "Das Unternehmen Epic Games hat angekündigt, künftig strenge Regeln für die Verwendung seiner Inhalte im Zusammenhang mit künstlicher Intelligenz durchzusetzen. Obwohl das Unternehmen selbst KI-Modelle einsetzt, soll verhindert werden, dass die eigenen Produkte und Tools von Dritten zum Training solcher Technologien verwendet werden. Dieser Schritt verdeutlicht einen wachsenden Trend in der Tech- und Gaming-Branche, bei dem Unternehmen mehr Kontrolle über ihre geistigen Eigentumsrechte im Zeitalter generativer KI fordern. Für Entwickler und Kreative bedeutet dies einen besseren Schutz ihrer digitalen Arbeitsumgebungen und Inhalte. Die Maßnahme trägt dazu bei, klare rechtliche und ethische Grenzen im Umgang mit urheberrechtlich geschütztem Material zu ziehen.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+    "publishedAt": "2026-12-20T21:03:51.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "13-jährige Iranerin läuft bei Fußballspiel ohne Kopftuch auf den Platz",
+    "summary": "Die 13-jährige Arefeh Azimi lief bei einem Erstligaspiel in Teheran ohne Kopftuch auf das Spielfeld, um einen Spieler zu umarmen.",
+    "detailedSummary": "Bei einem Erstligaspiel in der iranischen Hauptstadt Teheran betrat die 13-jährige Arefeh Azimi freudig lachend das Spielfeld. Ihr Ziel war es, ihren Lieblingsspieler zu umarmen, wobei sie demonstrativ kein Kopftuch trug. Diese spontane Handlung sorgte international für Aufsehen, da das Zeigen in der Öffentlichkeit ohne Kopfbedeckung für Frauen und Mädchen im Iran strikt reglementiert ist und oft harte Konsequenzen nach sich zieht. Die Bilder der Szene verbreiteten sich rasch weltweit und wurden als starkes Zeichen des Mutes wahrgenommen. Der Vorfall wirft ein Schlaglicht auf den alltäglichen Widerstand junger Menschen gegen die strengen Bekleidungsvorschriften im Land. Solche Momente verdeutlichen die anhaltende gesellschaftliche Dynamik und den Wunsch nach individueller Freiheit.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://rp-online.de/panorama/ausland/wie-die-iranerin-arefeh-azimi-13-am-sonntag-zur-heldin-wurde_aid-160371849",
+    "publishedAt": "2026-12-20T20:38:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "Good News Network",
     "originalLang": "en",
     "score": 7,
@@ -22,6 +94,30 @@
     "category": "Gaming",
     "originalUrl": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
     "publishedAt": "2026-12-20T19:00:17.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Vergleichstest von zehn mobilen Powerstations für unabhängige Stromversorgung",
+    "summary": "Ein aktueller Test analysiert über 60 mobile Solargeneratoren und kürt die zehn besten Modelle für den netzunabhängigen Einsatz.",
+    "detailedSummary": "Mobile Powerstations gewinnen sowohl für Outdoor-Aktivitäten als auch für die Absicherung zu Hause bei Stromausfällen zunehmend an Bedeutung. Ein umfassender Praxisvergleich hat nun die zehn leistungsfähigsten Geräte aus mehr als 60 getesteten Solargeneratoren ermittelt. Die Untersuchung bietet Verbrauchern eine orientierende Hilfestellung bei der Auswahl effizienter und zuverlässiger Energiespeicher. Solche tragbaren Systeme unterstützen die Nutzung erneuerbarer Energien, indem sie Solarstrom flexibel speichern und abrufbar machen. Damit tragen sie zu einer dezentralen und unabhängigeren Energieversorgung im Alltag bei.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-20T19:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "PC Gamer",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Das Vampir-Rollenspiel Nighthawks überzeugt durch tiefgründige und atmosphärische Quests",
+    "summary": "Das Indie-Rollenspiel Nighthawks wird für seine erzählerische Tiefe gelobt, die an klassische Genre-Höhepunkte erinnert.",
+    "detailedSummary": "Das Spiel Nighthawks widmet sich dem Vampir-Setting abseits bekannter Action-Klischees und setzt stattdessen auf eine dichte, erzählerische Atmosphäre. Besondere Anerkennung erhält das Spiel für gut geschriebene Quests, die den Spieler nachhaltig beschäftigen und an legendäre Vorbilder wie den Ocean House Hotel-Abschnitt aus Vampire: The Masquerade – Bloodlines erinnern. Damit zeigt das Projekt, dass gut geschriebene Geschichten und erzählerische Nuancen im modernen Gaming weiterhin einen hohen Stellenwert einnehmen. Für Rollenspielfans bietet der Titel eine gelungene Abwechslung, die den Fokus auf Atmosphäre und emotionale Bindung legt.",
+    "category": "Gaming",
+    "originalUrl": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+    "publishedAt": "2026-12-20T18:00:00.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
@@ -255,6 +351,18 @@
     "category": "Gaming",
     "originalUrl": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
     "publishedAt": "2026-12-20T01:12:36.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Rock Paper Shotgun",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Neues Roguelite-Rollenspiel Coinflict verknüpft Währung mit Lebensenergie",
+    "summary": "Das kommende Roguelite-Rollenspiel Coinflict verbindet spielerisch Finanzen und Gesundheit, indem im Spiel ausgegebenes Geld gleichzeitig die Lebensenergie darstellt.",
+    "detailedSummary": "Das Computerspiel Coinflict präsentiert ein neues Gameplay-Konzept, bei dem die Spielwährung direkt als Lebensenergie dient. Inspiriert von Pokémon, navigieren Spielende durch ein roguelite RPG, in dem jede Geldausgabe eine bewusste Reduzierung der eigenen Überlebenschancen bedeutet. Diese innovative Mechanik greift kapitalismuskritische Themen auf und setzt sie in eine spielmechanische Herausforderung um. Das Spiel bietet damit eine originelle und strategische Herangehensweise an das klassische Rollenspiel-Genre. Es stellt eine kreative Bereicherung für den Gaming-Sektor dar und regt spielerisch zum Nachdenken über den Umgang mit Ressourcen an.",
+    "category": "Gaming",
+    "originalUrl": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+    "publishedAt": "2026-12-19T21:33:00.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
