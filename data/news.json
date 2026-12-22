@@ -1,6 +1,54 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "OOP-Konferenz 2027 beleuchtet reale Mehrwerte von Künstlicher Intelligenz in der Softwarearchitektur",
+    "summary": "Die Software-Konferenz OOP widmet sich im Jahr 2027 der Frage, wie moderne Architektur jenseits von Marketing-Hypes praktisch und sinnvoll gestaltet werden kann.",
+    "detailedSummary": "Die Fachkonferenz OOP setzt für das Jahr 2027 den Fokus auf eine realistische Bestandsaufnahme in der Softwareentwicklung. Im Mittelpunkt stehen dabei moderne Ansätze der Softwarearchitektur sowie die konkrete Überprüfung, an welchen Stellen der Einsatz von Künstlicher Intelligenz tatsächlichen Nutzen bringt. Statt oberflächlicher Trends und reiner Hypes stehen fundierte Methoden und praxisnahe Anwendungen im Vordergrund. Diese sachliche Auseinandersetzung hilft Entwicklern und Unternehmen dabei, Ressourcen zielgerichtet und effizient einzusetzen. Damit trägt die Veranstaltung zu einer nachhaltigeren und durchdachten technologischen Entwicklung bei.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/OOP-Konferenz-2027-Jenseits-des-Hypes-worauf-es-wirklich-ankommt-11569048.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-22T13:05:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Open-Source-Mobilfunk: Eignes 5G-Netz auf einem Linux-Rechner einrichten",
+    "summary": "Durch die engere Zusammenarbeit von Ocudu und GNU Radio wird der Aufbau eines eigenen 5G-Netzes mit Open-Source-Software auf Linux-Rechnern weiter vereinfacht.",
+    "detailedSummary": "Der Artikel beleuchtet den aktuellen Stand von Open-Source-Lösungen im Mobilfunksektor. Im Mittelpunkt steht die Kooperation zwischen Ocudu und GNU Radio, die es Anwendern ermöglicht, mit frei zugänglicher Software zu experimentieren. Ein solcher Ratgeber zeigt auf, wie weit man heute bereits kommt, wenn man ein privates 5G-Netz auf einem Standard-Linux-Rechner betreibt. Diese Entwicklung fördert die Unabhängigkeit von proprietären Systemen und demokratisiert den Zugang zu moderner Telekommunikationstechnologie. Für Entwickler und Forscher bietet dies spannende Möglichkeiten zur Innovation und zum tieferen Verständnis von Mobilfunkprotokollen.",
+    "category": "Tech",
+    "originalUrl": "https://www.golem.de/news/open-source-im-mobilfunk-das-eigene-5g-netz-auf-einem-linux-rechner-2612-216605.html",
+    "publishedAt": "2026-12-22T12:30:02.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Wie Grand Theft Auto VI das Interesse an vernachlässigter Hardware der PlayStation 5 beleben könnte",
+    "summary": "Der bevorstehende Release von Grand Theft Auto VI könnte dazu beitragen, bestimmte bisher wenig beachtete Hardware-Komponenten der PlayStation 5 wieder in den Fokus zu rücken.",
+    "detailedSummary": "Der Artikel beleuchtet die Erwartungen rund um die Veröffentlichung von Grand Theft Auto VI und die damit verbundenen Effekte auf die PlayStation 5. Es wird diskutiert, ob das Spiel ausreicht, um den Kauf der Konsole für jene zu rechtfertigen, die bisher zu Alternativen wie dem Steam Deck gegriffen haben. Dabei wird der Blick auf Zubehör oder Hardware-Aspekte der Konsole gelenkt, die im bisherigen Produktlebenszyklus weniger Aufmerksamkeit erhalten haben. Für die Gaming-Community zeigt dies, wie ein einzelner Großtitel den Wert und die Wahrnehmung bestehender Plattformen nachhaltig beeinflussen kann. Solche Entwicklungen fördern die technische Auseinandersetzung mit der genutzten Hardware und bieten Spielern neue Kaufargumente.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/gta-6-performance-playstation-portal-streaming-cloud/",
+    "publishedAt": "2026-12-22T12:00:18.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Würdigung der Miniserie Dune – Die Kinder des Wüstenplaneten mit James McAvoy als herausragendes Sci-Fi-Werk",
+    "summary": "Die dreiteilige Miniserie 'Dune – Die Kinder des Wüstenplaneten' wird rückblickend als bemerkenswertes und tiefgründiges Science-Fiction-Meisterwerk gewürdigt.",
+    "detailedSummary": "Der Artikel beleuchtet die oft übersehene dreiteilige Fernsehadaption von Frank Herberts Romanen aus dem Jahr 2003. Im Fokus steht die Darstellung des verheerenden Kreislaufs von Revolutionen und dem Fall von Imperien. Mit Schauspielern wie James McAvoy bietet die Miniserie eine nuancierte und treue Umsetzung der komplexen literarischen Vorlage. Sie zeigt, dass ambitionierte Science-Fiction-Produktionen auch im kleineren Fernsehformat erzählerische Tiefe erreichen können. Diese Neubewertung lenkt den Blick auf ein unterschätztes Highlight der Genregeschichte, das Medienliebhabern und Sci-Fi-Fans eine lohnende Seherfahrung bietet.",
+    "category": "Media",
+    "originalUrl": "https://www.polygon.com/james-mcavoy-dune-sequel-sci-fi-masterpiece/",
+    "publishedAt": "2026-12-22T11:00:18.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "IGN",
     "originalLang": "en",
     "score": 7,
@@ -94,6 +142,18 @@
     "category": "Gaming",
     "originalUrl": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
     "publishedAt": "2026-12-21T17:45:38.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Rock Paper Shotgun",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Der Simulationstitel Retro Rail: Japan! verbindet entspannte Ästhetik mit überraschend anspruchsvollem Gameplay",
+    "summary": "Entgegen seiner gemütlichen Optik stellt der minimalistische Zugsimulator Retro Rail: Japan! Spieler vor große fahrerische Herausforderungen.",
+    "detailedSummary": "Auf den ersten Blick wirkt das Spiel Retro Rail: Japan! wie ein entspannter Zeitvertreib zur Erkundung der japanischen Landschaft im Lo-fi-Stil. Mit lediglich vier Bedienelementen für Geschwindigkeit, Bremsen und Signalhorn scheint die Steuerung zunächst denkbar einfach zu sein. Wer jedoch auf den lokalen Strecken, wie der Okitama-Linie, Bestleistungen erzielen möchte, bemerkt schnell den hohen Schwierigkeitsgrad. Das präzise Stoppen des schweren Zuges erfordert viel Feingefühl und erinnert an eine Runde Curling mit einer tonnenschweren Masse. Damit bietet der Titel Spielern eine gelungene Mischung aus beruhigender Ästhetik und tiefgehender, motivierender Herausforderung.",
+    "category": "Gaming",
+    "originalUrl": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
+    "publishedAt": "2026-12-21T17:20:50.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
