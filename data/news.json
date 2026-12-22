@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "IGN",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Abspannszene von Avengers: Doomsday für alle Kinovorführungen bestätigt",
+    "summary": "Entgegen ursprünglicher Pläne wird die post-credits scene von Avengers: Doomsday nun in sämtlichen Kinovorstellungen gezeigt und nicht mehr auf spezielle Formate beschränkt.",
+    "detailedSummary": "Nach vorherigen Bestätigungen von Disney gegenüber IGN, dass die Bonusszene im Anschluss an den Film nur in speziellen Infinity-Vision-Vorführungen zu sehen sein würde, gibt es nun eine Änderung. Berichten zufolge wird die Szene für alle Kinobesucher zugänglich sein, unabhängig von der gewählten Vorführungsart. Diese Entscheidung sorgt dafür, dass alle Fans das vollständige Filmerlebnis gleichermaßen genießen können. Es gewährleistet eine Chancengleichheit für das Publikum im Kino, ohne dass bestimmte Ticketkategorien erworben werden müssen. Damit wird sichergestellt, dass die kreative Vision des Films allen Zuschauern im gleichen Maße präsentiert wird.",
+    "category": "Media",
+    "originalUrl": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
+    "publishedAt": "2026-12-21T23:27:38.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "PC Gamer",
     "originalLang": "en",
     "score": 7,
@@ -34,6 +46,18 @@
     "category": "Gaming",
     "originalUrl": "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/",
     "publishedAt": "2026-12-21T19:40:09.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Schwimmende Solaranlage versorgt Wasseraufbereitungsanlage in Ohio mit Strom",
+    "summary": "Eine Stadt in Ohio nutzt eine schwimmende Solaranlage auf ihrem Reservoir, um den Energieverbrauch einer Wasseraufbereitungsanlage zu senken.",
+    "detailedSummary": "Eine US-amerikanische Stadt hat eine innovative Lösung zur Deckung des Energiebedarfs ihrer Wasseraufbereitung gefunden, indem sie eine schwimmende Photovoltaikanlage auf dem dazugehörigen Stausee installierte. Die Anlage mit einer Leistung von 2 Megawatt benötigt nur halb so viel Land wie eine konventionelle Freiflächen-Solarkonstruktion. Dadurch wurden rund 3,5 Hektar Land für andere Nutzungen geschont. Dieses Projekt verknüpft die effiziente Nutzung vorhandener Wasserflächen geschickt mit der umweltfreundlichen Stromerzeugung. Damit stellt die Installation ein praktisches Beispiel für flächeneffiziente regenerative Energien dar.",
+    "category": "Umwelt",
+    "originalUrl": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+    "publishedAt": "2026-12-21T19:30:28.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
