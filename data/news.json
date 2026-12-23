@@ -1,6 +1,102 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Tagesschau",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Serbische Studentenbewegung nominiert früheren Notenbankchef Soskic als Regierungschef",
+    "summary": "Die serbische Studentenbewegung hat den Wirtschaftsprofessor Dejan Soskic als Ministerpräsidenten nominiert. Er soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
+    "detailedSummary": "In Serbien hat die studentische Bewegung den ehemaligen Notenbankchef und Wirtschaftsprofessor Dejan Soskic als Kandidaten für das Amt des Regierungschefs vorgeschlagen. Mit dieser Nominierung verbindet sich die Hoffnung auf politische Reformen, insbesondere im Hinblick auf die Stärkung des Rechtsstaates und die Bekämpfung der Korruption. Der Schritt zeigt das aktive politische Engagement junger Menschen in dem Land, die konstruktiv an der Gestaltung der Zukunft mitwirken wollen. Durch die Benennung eines renommierten Experten für Wirtschaft und Finanzen setzt die Bewegung auf fachliche Kompetenz und institutionelle Stabilität. Dies wird als ermutigendes Zeichen für demokratische Prozesse und zivilgesellschaftliche Teilhabe in der Region gewertet.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
+    "publishedAt": "2026-12-23T09:12:13.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "c't-Sonderheft zeigt Möglichkeiten für lokale Künstliche Intelligenz auf dem eigenen Computer",
+    "summary": "Künstliche Intelligenz lässt sich mit entsprechender Hardware auch direkt auf dem eigenen Rechner betreiben, wodurch monatliche Cloud-Kosten entfallen.",
+    "detailedSummary": "Das neue Sonderheft der Fachzeitschrift c't widmet sich dem Betrieb von Künstlicher Intelligenz abseits kommerzieller Cloud-Dienste von Anbietern wie OpenAI oder Anthropic. Nutzer erfahren darin, wie sie KI-Modelle lokal auf ihrer eigenen Hardware ausführen können. Dies ermöglicht nicht nur eine größere Unabhängigkeit von externen Anbietern, sondern schützt auch die Privatsphäre der Anwender, da keine Daten an Dritte übermittelt werden müssen. Zudem entfallen durch den lokalen Betrieb die sonst üblichen monatlichen Nutzungsgebühren für Cloud-Token. Damit stellt diese Entwicklung einen wichtigen Schritt hin zu mehr Datensouveränität und zugänglicherer Technologie für Privatanwender dar.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-23T09:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Generationenwechsel auf der Rheinfähre zwischen Meerbusch und Düsseldorf",
+    "summary": "Nach 60 Jahren übergibt die Familie Schäfer die Traditionsfähre an die Rheinbahn. Fährmann Hajo zieht sich nach einem langen Berufsleben zurück.",
+    "detailedSummary": "Über sechs Jahrzehnte hinweg hat die Familie Schäfer die Fährverbindung zwischen Kaiserswerth und Langst-Kierst zuverlässig betrieben und damit Generationen von Pendlerinnen und Pendlern über den Rhein gebracht. Zum Jahresende wird nun ein historisches Kapitel enden, wenn der Schlüssel offiziell an die Rheinbahn übergeben wird. Während das Schiff in Meerbusch verbleibt und der Betrieb gesichert ist, bedeutet dies für die Familie einen emotionalen Abschied von ihrer langjährigen Lebensaufgabe. Fährmann Hajo Schäfer blickt trotz der Wehmut gefasst auf den Ruhestand und freut sich auf den kommenden Lebensabschnitt. Die Geschichte würdigt ein Stück lokale Identität und das jahrzehntelange Engagement einer Familie für die Region.",
+    "category": "Lokal",
+    "originalUrl": "https://rp-online.de/nrw/staedte/meerbusch/faehre-meerbusch-duesseldorf-rheinbahn-uebernimmt-den-faehrbetrieb_aid-159647609",
+    "publishedAt": "2026-12-23T08:57:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "openHAB in Version 5.3 verbessert Datenschutz durch lokale KI und schließt Sicherheitslücken",
+    "summary": "Die Smart-Home-Plattform openHAB bringt in Version 5.3 neue Sprachsteuerungsfunktionen und setzt verstärkt auf lokale KI. Zudem wurden 27 Sicherheitslücken behoben.",
+    "detailedSummary": "Die quelloffene Smart-Home-Plattform openHAB hat mit der Version 5.3 ein umfassendes Update erhalten, das sowohl die Funktionalität als auch die Sicherheit erhöht. Besonders hervorzuheben ist die Erweiterung der KI-Funktionen, die nun eine Sprachsteuerung direkt im Browser sowie die Anbindung lokaler Sprachmodelle (LLMs) ermöglichen. Dies ist ein wichtiger Schritt für den Datenschutz, da Nutzer ihre Sprachbefehle verarbeiten können, ohne zwingend auf Cloud-Dienste angewiesen zu sein. Darüber hinaus wurden im Rahmen dieses Updates 27 bekannte Sicherheitslücken geschlossen, was die Stabilität und Zuverlässigkeit des Systems verbessert. Damit bietet die Plattform ihren Anwendern eine sicherere und flexiblere Steuerung ihres vernetzten Zuhauses.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-23T08:43:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "HP Z8 Fury G6i im Test: Leistungsstarke Workstation mit Xeon-Prozessoren und Blackwell-GPUs",
+    "summary": "HPs neue High-End-Workstation verbindet enorme Rechenleistung mit einem durchdachten, überraschend ruhigen Kühlungsdesign.",
+    "detailedSummary": "Die Fachpublikation Golem.de hat die neue High-End-Workstation HP Z8 Fury G6i einem ausführlichen Test unterzogen. Das System kombiniert einen leistungsfähigen Xeon 600 Prozessor mit modernen Blackwell-GPUs für anspruchsvolle professionelle Anwendungen. Besonders hervorgehoben wird dabei das durchdachte Design des Geräts, das trotz der enormen Hardware-Leistung im Betrieb angenehm ruhig bleibt. Diese technische Weiterentwicklung bietet Profis in rechenintensiven Branchen eine verlässliche und effiziente Arbeitsumgebung. Damit zeigt der Test, wie moderne Hardware-Architektur Leistung und Arbeitskomfort erfolgreich vereinen kann.",
+    "category": "Tech",
+    "originalUrl": "https://www.golem.de/news/hp-z8-fury-g6i-im-test-die-workstation-die-wir-einem-mercedes-vorziehen-wuerden-2612-215648.html",
+    "publishedAt": "2026-12-23T08:30:02.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Hamburg bereitet den Einsatz von bis zu 100 Robotaxis pro Anbieter vor",
+    "summary": "Die Hansestadt Hamburg plant offenbar die Zulassung von autonomen Taxis im Stadtgebiet. Zunächst ist ein Kontingent von bis zu 100 Fahrzeugen pro Betreiber vorgesehen.",
+    "detailedSummary": "Hamburg unternimmt konkrete Schritte zur Integration von autonomer Mobilität im regulären Stadtverkehr. Laut Berichten bereitet die Stadt die rechtlichen und organisatorischen Rahmenbedingungen vor, damit selbstfahrende Taxis auf die Straße kommen können. Als Obergrenze ist zunächst ein Start mit jeweils 100 Fahrzeugen pro Anbieter angedacht. Dieser Schritt markiert einen wichtigen Meilenstein für die Erprobung und den praktischen Alltagstest zukunftsweisender Verkehrstechnologien in Deutschland. Solche Projekte helfen dabei, die urbane Mobilität effizienter zu gestalten und wertvolle Daten für den regulären Betrieb autonomer Fahrzeuge zu sammeln.",
+    "category": "Tech",
+    "originalUrl": "https://rp-online.de/panorama/deutschland/bericht-hamburg-will-100-robotaxis-zulassen-auch-tesla-im-gespraech_aid-160520255",
+    "publishedAt": "2026-12-23T08:29:19.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Historischer Jahrestag: Vor 40 Jahren gelang der erste Nonstop-Weltflug ohne Betankung",
+    "summary": "Vor genau 40 Jahren landete das Flugzeug The Voyager nach einem neuntägigen Nonstop-Flug um die Welt und stellte damit einen bis heute ungebrochenen Rekord auf.",
+    "detailedSummary": "Das Flugzeug The Voyager schrieb vor 40 Jahren Luftfahrtgeschichte, als es nach einer neuntägigen Reise als erstes Flugzeug nonstop und ohne Betankung die Welt umrundete. Dieser Meilenstein wurde von den Brüdern Dick und Burt Rutan sowie Jeana Yeager erdacht und ursprünglich auf einer Serviette skizziert. Die Konstruktion aus der Rutan Aircraft Factory ermöglichte einen Weltrekord, der bis zum heutigen Tag Bestand hat. Die Leistung zeigt eindrucksvoll, was durch visionäres Denken und ingenieurtechnische Präzision im Bereich der Luftfahrt erreicht werden kann. Diese historische Errungenschaft bleibt ein herausragendes Beispiel für menschliche Innovationskraft.",
+    "category": "Wissenschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/events061223/",
+    "publishedAt": "2026-12-23T08:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "PC Gamer",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Videospiel betont Bedeutung menschlicher Verbindungen",
+    "summary": "Das Videospiel Schrödinger's Call wird als wertvoller Beitrag hervorgehoben, der die Wichtigkeit menschlicher Verbundenheit verdeutlicht.",
+    "detailedSummary": "Der Artikel beleuchtet das Spiel Schrödinger's Call und beschreibt es als eine gelungene künstlerische Arbeit, die zum Nachdenken anregt. Kunst wird darin als grundlegender Versuch verstanden, zwischenmenschliche Brücken zu bauen und Isolation entgegenzuwirken. Gerade in der heutigen Zeit bietet das Medium eine wertvolle Perspektive auf gesellschaftliche Nähe und Empathie. Die positive Erwähnung zeigt, dass Videospiele tiefgründige emotionale Erfahrungen vermitteln und das Bewusstsein für soziale Bindungen stärken können.",
+    "category": "Gaming",
+    "originalUrl": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+    "publishedAt": "2026-12-23T03:49:40.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "PC Gamer",
     "originalLang": "en",
     "score": 7,
@@ -37,6 +133,18 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Sechs vielversprechende Indie-Spiele nach den Game Awards im Fokus",
+    "summary": "Nach den diesjährigen Game Awards rücken sechs neue Steam-Spiele unabhängiger Entwickler in den Vordergrund.",
+    "detailedSummary": "Im Anschluss an die jüng Verleihung der Game Awards lenkt eine Übersicht den Blick auf sechs vielversprechende Spieletitel für die Plattform Steam. Die vorgestellten Projekte stammen von namhaften unabhängigen Entwicklern und wurden im Rahmen der Veranstaltung frisch angekündigt. Diese Zusammenstellung bietet Spielern eine Orientierung über kommende kreative Veröffentlichungen abseits der großen Blockbuster. Solche Berichte unterstützen die Wahrnehmung unabhängiger Entwicklungsstudios und ihrer innovativen Arbeiten in der Medienlandschaft.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/wishlister-dec-22/",
+    "publishedAt": "2026-12-22T22:47:31.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "IGN",
     "originalLang": "en",
     "score": 7,
@@ -46,6 +154,18 @@
     "category": "Gaming",
     "originalUrl": "https://www.ign.com/articles/legend-of-zelda-will-link-talk-biggest-questions-about-the-2027-movie-ganondorf-benjamin-evan-ainsworth",
     "publishedAt": "2026-12-22T22:40:52.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Übersicht der elf empfehlenswerten Videospiel-Geheimtipps des Jahres 2026",
+    "summary": "Eine neue redaktionelle Übersicht stellt elf bemerkenswerte Videospiel-Geheimtipps aus dem Jahr 2026 vor, die auch im kommenden Jahr für Spielspaß sorgen.",
+    "detailedSummary": "Das Jahr 2026 hat eine Vielzahl an weniger bekannten Videospielen hervorgebracht, die oft als Geheimtipps oder tiefgründige Insidertipps gelten. Eine aktuelle Zusammenstellung des Mediums Polygon beleuchtet elf dieser Titel, die abseits der großen Blockbuster erschienen sind. Diese Spiele bieten frische Ansätze und kreative Spielerlebnisse für ein interessiertes Publikum. Die Auswahl soll dabei helfen, lohnenswerte Entdeckungen nachzuholen, die im allgemeinen Trubel möglicherweise untergegangen sind. Solche Übersichten fördern die Vielfalt in der Medienlandschaft, indem sie kleinere Entwicklerstudios und deren kreative Arbeit unterstützen. Damit wird Spielern eine Orientierung geboten, um abseits des Mainstreams neue und bereichernde digitale Unterhaltung zu finden.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/best-gaming-hidden-gems-2026/",
+    "publishedAt": "2026-12-22T21:30:18.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
