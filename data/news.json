@@ -1,6 +1,42 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Tagesschau",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "Serbien leitet nach Wahlerfolg der Studierenden Reformprozess und Präsidentenwahl ein",
+    "summary": "Nach dem politischen Machtwechsel in Serbien stehen die Zeichen auf Reformen. Auch bei der anstehenden Wahl des neuen Staatspräsidenten gilt der Kandidat der reformorientierten Studentischen Liste als klarer Favorit.",
+    "detailedSummary": "In Serbien zeichnet sich ein historischer politischer Wandel ab, nachdem die Studentische Liste einen bedeutenden Wahlsieg errungen hat. Dieser Erfolg markiert das Ende der Ära von Präsident Vucic und eröffnet dem Land neue Wege für demokratische Reformen. Im Anschluss an diese Entwicklung wählt Serbien nun einen neuen Staatspräsidenten, um den institutionellen Neuanfang zu festigen. Auch für dieses Amt geht der Kandidat der Studentischen Liste als klarer Favorit ins Rennen. Diese politische Neuorientierung wird als positives Signal für Stabilität, demokratische Mitbestimmung und gesellschaftliche Erneuerung in der Region gewertet.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+    "publishedAt": "2026-12-27T04:03:54.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Tagesschau",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "OSZE sichert Arbeitsfähigkeit durch Einigung auf Vorsitzstaaten für die nächsten vier Jahre",
+    "summary": "Nach monatelangen Blockaden und schwierigen Verhandlungen hat sich die OSZE auf eine rotierende Führung für die kommenden vier Jahre geeinigt.",
+    "detailedSummary": "Trotz tiefgreifender Spannungen, insbesondere im Zusammenhang mit dem Krieg in der Ukraine, ist es der Organisation für Sicherheit und Zusammenarbeit in Europa gelungen, einen Kompromiss zu finden. Kurz vor Jahresende verständigten sich die Mitgliedstaaten auf vier Länder, die in den nächsten Jahren abwechselnd den Vorsitz übernehmen werden. Diese Einigung wendet eine drohende Handlungsunfähigkeit der wichtigen diplomatischen Plattform ab. Sie zeigt, dass multilaterale Gesprächskanäle auch in geopolitisch extrem schwierigen Zeiten aufrechterhalten werden können. Damit bleibt ein zentrales Forum für Dialog und Krisenprävention in Europa arbeitsfähig.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+    "publishedAt": "2026-12-27T01:45:48.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "Technische Weiterentwicklung von VR- und Mixed-Reality-Brillen im Jahresrückblick",
+    "summary": "Ein aktueller Rückblick zeigt bedeutende technische Fortschritte bei VR-Brillen, darunter die Portierung von aufwendigen Spielen auf mobile Chips und neue High-End-Hardware.",
+    "detailedSummary": "Der Jahresrückblick auf den Markt für Virtual- und Mixed-Reality-Brillen beleuchtet die jüngsten technologischen Entwicklungen und Leistungssteigerungen. Ein bemerkenswerter Fortschritt ist Valves Portierung des Titels „Half-Life: Alyx“ auf mobile Chips, was zeigt, dass komplexe VR-Erlebnisse zunehmend auf autonomere Geräte wandern. Gleichzeitig treiben Hersteller wie Pimax den Hardware-Markt voran, indem sie selbst extrem leistungsfähige Grafikkarten herausfordern. Diese Innovationen machen immersive Technologien zugänglicher und steigern die grafische sowie rechentechnische Qualität mobiler und stationärer Systeme. Für die Gaming- und Medienbranche bedeuten diese Verbesserungen eine Erweiterung der Möglichkeiten und eine höhere Attraktivität der VR-Plattformen.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/hintergrund/VR-Brillen-im-Jahresrueckblick-Was-die-Generation-2026-leistet-11570269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-26T23:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "Good News Network",
     "originalLang": "en",
     "score": 8,
