@@ -1,6 +1,42 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Sicherheitsanalyse zeigt: GSM-R-Verschlüsselung geknackt, aber Bahnfunk bleibt gegen Manipulation geschützt",
+    "summary": "Forschende haben die Verschlüsselung des digitalen Zugfunks GSM-R erfolgreich analysiert, geben jedoch Entwarnung für die Sicherheit des Bahnverkehrs.",
+    "detailedSummary": "Auf dem Chaos Communication Congress (40C3) haben IT-Sicherheitsforschende Einblicke in die Schwachstellen des bisherigen digitalen Zugfunks GSM-R gegeben. Obwohl die verwendete Verschlüsselung geknackt werden konnte, besteht nach aktuellem Stand keine Gefahr, dass Angreifer dadurch Fahrbefehle fälschen oder Züge steuern können. Die Architektur des Systems sieht zusätzliche Sicherheitsmechanismen vor, die unautorisierte Eingriffe in den Fahrbetrieb verhindern. Diese Erkenntnisse sind besonders wertvoll für die Entwicklung des kommenden Nachfolgestandards FRMCS, um von Beginn an höchste Sicherheitsstandards zu gewährleisten. Die Analyse demonstriert eindrucksvoll, wie durch transparente Sicherheitsforschung potenzielle Risiken frühzeitig verstanden und für zukünftige Infrastrukturen behoben werden können.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-28T10:10:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Der Filmklassiker „Star Trek: Generations“ ist aktuell kostenlos im Streaming verfügbar",
+    "summary": "Das historische Crossover zwischen Captain Kirk und Captain Picard ist ab sofort frei auf Pluto TV abrufbar. Dies bietet eine gute Gelegenheit, den oft unterschätzten Science-Fiction-Film neu zu entdecken.",
+    "detailedSummary": "Der Film „Star Trek: Generations“ ist 32 Jahre nach seiner Veröffentlichung nun offiziell und kostenlos auf der Streaming-Plattform Pluto TV verfügbar. Das Werk markiert ein bedeutendes Zusammentreffen in der Franchise-Geschichte, da es die Generationen der Kapitäne James T. Kirk und Jean-Luc Picard erstmals auf der Leinwand zusammenführte. Obwohl der Film unter Fans oft kontrovers diskutiert und teils als unterschätzt angesehen wird, bietet diese neue Verfügbarkeit eine einfache Möglichkeit für das Publikum, das Werk erneut zu betrachten. Für Film- und Science-Fiction-Liebhaber stellt dies eine erfreuliche Gelegenheit dar, ein Stück Mediengeschichte ohne finanzielle Hürden zu erleben. Die Bereitstellung auf einem kostenlosen werbefinanziertem Dienst macht den Klassiker für ein breiteres Publikum zugänglich.",
+    "category": "Media",
+    "originalUrl": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
+    "publishedAt": "2026-12-28T03:55:17.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Offizieller Prequel-Roman zu Baldur's Gate 3 für Juni 2027 angekündigt",
+    "summary": "Ein neues offizielles Buch wird im Jahr 2027 erscheinen und die Vorgeschichte der beliebten Figur Schattenherz beleuchten.",
+    "detailedSummary": "Fans des gefeierten Rollenspiels Baldur's Gate 3 dürfen sich auf neue Einblicke in das Universum freuen. Ein offizieller Prequel-Roman wurde angekündigt, der die Vergangenheit der Figur Schattenherz näher beleuchtet. Das Buch soll im Juni 2027 veröffentlicht werden und vertieft die erzählerischen Hintergründe des Spiels. Solche literarischen Erweiterungen bieten eine erfreuliche Möglichkeit für die Spielerschaft, sich noch intensiver mit den bekannten Charakteren und deren Geschichten auseinanderzusetzen.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
+    "publishedAt": "2026-12-28T00:45:17.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "Tagesschau",
     "originalLang": "de",
     "score": 8,
