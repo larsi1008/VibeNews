@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Indie-Entwickler veröffentlicht Spiel vorab auf Roblox als Schutz vor KI-Plagiaten",
+    "summary": "Ein unabhängiges Entwicklungsstudio hat sein kommendes Spiel vorzeitig auf Roblox veröffentlicht, um dem schnellen Aufkommen von KI-generierten Kopien zuvorzukommen.",
+    "detailedSummary": "Angesichts der zunehmenden Verbreitung von KI-gestützten Klonen in der Spieleindustrie ergreifen Entwickler neue Schutzmaßnahmen. Um Urheberrechtsverletzungen und das Aufkommen von Nachahmungen vor dem eigentlichen Veröffentlichungstermin zu verhindern, wählte ein Indie-Studio den ungewöhnlichen Weg eines Vorab-Releases auf der Plattform Roblox. Dieser Schritt zeigt, wie kreative Köpfe auf technologische Herausforderungen reagieren, um ihre geistigen Eigentumsrechte zu sichern. Solche pragmatischen Lösungen verdeutlichen die Anpassungsfähigkeit kleiner Teams im Umgang mit modernen Automatisierungswerkzeugen. Es ist ein bemerkenswerter Ansatz, um sich in einem sich rasant verändernden Marktumfeld zu behaupten.",
+    "category": "Gaming",
+    "originalUrl": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
+    "publishedAt": "2026-12-28T23:05:24.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "IGN",
     "originalLang": "en",
     "score": 7,
@@ -10,6 +22,18 @@
     "category": "Media",
     "originalUrl": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
     "publishedAt": "2026-12-28T21:37:52.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 9,
+    "honestTitle": "Neues CT-Scanner-Design senkt Strahlenbelastung für Patienten um bis zu 90 Prozent",
+    "summary": "Chinesische Krankenhäuser setzen erstmals kommerzielle Photon-Counting-CT-Scanner ein, die die Strahlendosis für Patienten drastisch reduzieren.",
+    "detailedSummary": "Nach zehnjähriger Forschungs- und Entwicklungsarbeit hat das Unternehmen Neusoft Medical Systems eine neue Generation von CT-Scannern auf den Markt gebracht. Erste Geräte basierend auf der verbesserten Photon-Counting-Technologie wurden bereits an Krankenhäuser im Norden und Süden Chinas ausgeliefert. Die Neuentwicklung ermöglicht es, die medizinische Bildgebung durchzuführen und dabei die Strahlenbelastung für die Patienten um bis zu 90 Prozent zu senken. Dieser medizinische Fortschritt erhöht die Sicherheit bei diagnostischen Untersuchungen erheblich und stellt einen wichtigen Meilenstein in der Medizintechnik dar.",
+    "category": "Gesundheit",
+    "originalUrl": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+    "publishedAt": "2026-12-28T20:30:32.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
@@ -646,6 +670,18 @@
     "category": "Gaming",
     "originalUrl": "https://www.polygon.com/low-commitment-jrpgs/",
     "publishedAt": "2026-12-26T16:41:42.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Rock Paper Shotgun",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Persönlicher Jahresrückblick auf bemerkenswerte Videospiele des Jahres 2026",
+    "summary": "Ein Redakteur blickt auf ein gamingreiches Jahr zurück und teilt seine persönlichen Entdeckungen abseits der großen Blockbuster.",
+    "detailedSummary": "Der Artikel beleuchtet das Gaming-Jahr 2026 aus einer sehr persönlichen Perspektive eines Redakteurs. Trotz anfänglicher Schwierigkeiten bei der Fokussierung durch zahlreiche Veröffentlichungen fand er unerwartete Leidenschaften in Titeln wie Mewgenics. Auch der Titel Satisfactory sorgte für hunderte Spielstunden und intensive Momente beim Aufbau von Spielwelten. Abseits der traditionellen Bestenlisten werden in diesem Rückblick einige versteckte Perlen gewürdigt, die dem Autor besondere Freude bereiteten. Es ist ein ruhiger, reflektierter Blick auf die positiven Erlebnisse, die Videospiele im Laufe eines Jahres bieten können.",
+    "category": "Gaming",
+    "originalUrl": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+    "publishedAt": "2026-12-26T16:00:00.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
