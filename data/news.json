@@ -1,6 +1,78 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Tagesschau",
+    "originalLang": "de",
+    "score": 8,
+    "honestTitle": "ISS-Besatzung repariert ausgefallenen Kühlkreislauf im Außeneinsatz",
+    "summary": "Nach dem Ausfall eines Kühlkreislaufs an der Internationalen Raumstation ISS konnten Astronauten den Schaden durch drei erfolgreiche Außeneinsätze vollständig beheben.",
+    "detailedSummary": "Kurz vor Weihnachten kam es an der Internationalen Raumstation ISS zu einem technischen Defekt, bei dem einer der beiden essentiellen Kühlkreisläufe ausfiel. Um die Funktionsfähigkeit der Station zu sichern, war ein Eingreifen direkt im Weltall notwendig. In insgesamt drei anspruchsvollen Außeneinsätzen begaben sich Astronauten in den erdnahen Orbit, um die beschädigte Kühlpumpe zu reparieren. Die Mission war erfolgreich, wodurch der betroffene Kühlkreislauf wieder voll einsatzfähig ist. Diese erfolgreiche Instandhaltung unterstreicht die technische und handwerkliche Kompetenz der Besatzung im Umgang mit komplexen Systemen im All.",
+    "category": "Wissenschaft",
+    "originalUrl": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+    "publishedAt": "2026-12-29T20:35:10.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Sohn sucht nach Verfassern von Weihnachtskarten für seinen Vater aus dem Vietnamkrieg",
+    "summary": "Fast 60 Jahre nach Ende des Vietnamkriegs versucht der Sohn eines Veteranen, die vietnamesischen Schulkinder ausfindig zu machen, die seinem Vater damals Weihnachtskarten geschickt hatten.",
+    "detailedSummary": "Der Sohn eines verstorbenen Vietnamkriegs-Veteranen hat sich auf die Suche nach den Verfassern einer historischen Weihnachtskarten-Sammlung aus dem Jahr 1966 gemacht. Die Karten stammten damals von Schülerinnen einer christlichen Mädchenschule in Vietnam und erreichten seinen Vater inmitten des Konflikts. Trotz der langen Zeitspanne, der geografischen Distanz und sprachlicher Barrieren möchte Dave Jacobson die Absenderinnen nun finden, um sich für die freundliche Geste von damals zu bedanken. Diese persönliche Suche verdeutlicht, wie kleine Zeichen der Menschlichkeit und des Friedens selbst in Zeiten des Krieges über Jahrzehnte hinweg nachwirken können. Die Geschichte zeigt ein verbindendes Band zwischen Menschen verschiedener Kulturen trotz historischer Konflikte.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+    "publishedAt": "2026-12-29T19:32:17.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Einblicke in Teslas Batteriediagnose durch Softwareanalyse",
+    "summary": "Ein Sicherheitsforscher hat analysiert, wie Tesla die Software zur Überwachung und Fehlererkennung bei Autobatterien einsetzt.",
+    "detailedSummary": "Nach einem eigenen Akkuproblem hat der bekannte Hacker Felix Domke die Software seines Teslas genauer unter die Lupe genommen. Seine Untersuchung gibt Einblicke in die Mechanismen, mit denen der Fahrzeughersteller den Zustand und mögliche Probleme von Autobatterien überwacht. Solche technischen Analysen tragen zu einem besseren Verständnis moderner E-Fahrzeug-Technologien und deren Software-Infrastruktur bei. Für Technikinteressierte bietet der Bericht einen transparenten Blick unter die Haube der Batterieüberwachung. Es zeigt, wie tiefgreifend Fahrzeughalter und Experten die digitale Steuerung moderner Elektroautos nachvollziehen können.",
+    "category": "Tech",
+    "originalUrl": "https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html",
+    "publishedAt": "2026-12-29T17:22:01.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Claude-App für iOS und Android ermöglicht Erstellung von Widgets durch Texteingabe",
+    "summary": "Die mobile Claude-Anwendung wurde um eine Funktion erweitert, mit der Nutzer über Prompts individuelle Startbildschirm-Widgets generieren und direkt einsetzen können.",
+    "detailedSummary": "Die Entwickler der KI-Anwendung Claude haben ein neues Update für ihre mobilen Apps auf iOS und iPadOS sowie Android veröffentlicht. Kern dieser Aktualisierung ist eine Funktion zur Erstellung maßgeschneiderter Home-Screen-Widgets mittels einfacher Texteingabe. Nutzerinnen und Nutzer können nun per Prompt beschreiben, welches Widget sie benötigen, woraufhin dieses unmittelbar erstellt und auf dem Mobiltelefon verwendet werden kann. Diese Neuerung erleichtert den alltäglichen Zugriff auf spezifische Informationen und Funktionen, indem sie die Erstellung personalisierter Werkzeuge für jedermann zugänglich macht. Damit zeigt sich einmal mehr, wie generative KI den direkten Nutzen von Endgeräten im Alltag individuell verbessern kann.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-29T17:19:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Polygon",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Regisseure der Avengers-Filme kündigen Genrewandel für Secret Wars an",
+    "summary": "Die Regisseure Anthony und Joe Russo haben angekündigt, dass der kommende Film Avengers: Secret Wars überraschend als High-Fantasy-Film inszeniert wird.",
+    "detailedSummary": "Laut den offiziellen Aussagen der Regisseure wird der nächste große Avengers-Titel eine deutliche genretypische Wandlung vollziehen und Elemente des High-Fantasy-Films in das bekannte Superhelden-Universum integrieren. Diese kreative Neuausrichtung bietet Filmschaffenden neuen Spielraum für visuelle und narrative Experimente innerhalb des etablierten Franchises. Für das Publikum bedeutet dies eine frische Herangehensweise an eine langjährige Filmreihe, die sich bisher vor allem im Bereich der Science-Fiction und des klassischen Superheldenkinos bewegte. Die Bekanntgabe gibt einen ersten Einblick in die kreative Vision hinter den Kulissen und zeigt den Mut zur erzählerischen Weiterentwicklung bei Großproduktionen. Damit wird das Interesse von Medien- und Filmliebhabern geweckt, die neue Impulse in diesem Genre schätzen.",
+    "category": "Media",
+    "originalUrl": "https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/",
+    "publishedAt": "2026-12-29T17:17:32.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "PC Gamer",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Rückkehr bekannter Klassiker belebt die Gaming-Branche im Jahr 2026",
+    "summary": "Das Jahr 2026 bringt zahlreiche längst verloren geglaubte Videospiel-Klassiker in modernisierter Form zurück.",
+    "detailedSummary": "Die Spielelandschaft im Jahr 2026 ist stark geprägt von der Wiederbelebung historischer und teils bereits abgeschriebener Spieletitel. Durch sorgfältige Neuauflagen und Fortsetzungen erhalten Klassiker eine neue Bühne, die sowohl langjährige Fans als auch ein jüngeres Publikum anspricht. Diese Entwicklung zeigt, dass ältere geistige Eigentümer auch in der modernen Gaming-Kultur einen enormen Wert besitzen. Viele dieser Projekte wurden von der Community jahrelang vermisst, weshalb ihre Rückkehr positiv aufgenommen wird. Dies bereichert die Vielfalt auf dem Medienmarkt erheblich.",
+    "category": "Gaming",
+    "originalUrl": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
+    "publishedAt": "2026-12-29T15:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "heise online",
     "originalLang": "de",
     "score": 7,
@@ -118,6 +190,30 @@
     "category": "Media",
     "originalUrl": "https://www.ign.com/articles/avengers-doomsday-scrolling-could-you-really-crash-one-universe-into-another",
     "publishedAt": "2026-12-29T10:00:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "ScienceDaily",
+    "originalLang": "en",
+    "score": 9,
+    "honestTitle": "Forschende entdecken verletzliche Stelle bei therapieresistentem Brustkrebs",
+    "summary": "Wissenschaftlern ist es gelungen, eine Schwachstelle bei Brustkrebs zu identifizieren, der gegen Standardtherapien resistent ist. Die gezielte Bekämpfung dieser Schwachstelle verlangsamte das Tumorwachstum in präklinischen Modellen.",
+    "detailedSummary": "Forschende haben eine bislang verborgene Schwachstelle in Brustkrebstumoren entdeckt, die Resistenzen gegen herkömmliche Behandlungen entwickelt haben. Durch die gezielte Ausrichtung auf diese neu identifizierte Vulnerabilität konnte in präklinischen Versuchen das Tumorwachstum erfolgreich verlangsamt und das Überleben verlängert werden. Dieser wissenschaftliche Fortschritt eröffnet vielversprechende neue Ansätze für zukünftige Therapiestrategien in der Onkologie. Die Erkenntnisse könnten dabei helfen, wirksamere Behandlungsoptionen für Patientinnen und Patienten zu entwickeln, bei denen Standardtherapien nicht mehr anschlagen. Damit bietet die Entdeckung neue Hoffnung im Kampf gegen besonders hartnäckige Krebsformen.",
+    "category": "Gesundheit",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+    "publishedAt": "2026-12-29T09:46:34.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Irlands Verfassung von 1937 legte den Grundstein für Demokratie und Bildung",
+    "summary": "Vor 80 Jahren trat die Verfassung der Republik Irland in Kraft, die demokratische Ideale verankerte und das Recht auf kostenlose Grundbildung einführte.",
+    "detailedSummary": "Vor 80 Jahren, genau eineinhalb Jahrzehnte nach dem irischen Unabhängigkeitskrieg und einer Übergangsphase, wurde der moderne irische Staat durch die Annahme einer eigenen Verfassung begründet. Dieses Dokument verschrieb sich demokratischen Idealen und definierte die Bürgerschaft als Souverän des Landes. Zudem garantierte es jedem Kind das Recht auf eine vom Staat finanzierte, kostenfreie Grundschulbildung. Dieser historische Meilenstein legte ein wichtiges Fundament für die gesellschaftliche Entwicklung und Chancengleichheit in Irland.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/events061229/",
+    "publishedAt": "2026-12-29T08:00:00.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
