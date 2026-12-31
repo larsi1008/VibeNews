@@ -1,6 +1,90 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Künstliche Intelligenz unterstützt Administratoren bei der Fehlersuche an Routern",
+    "summary": "Künstliche Intelligenz hat in einem Testumfeld erfolgreich bei der Analyse von Netzwerkschwachstellen geholfen und bietet Administratoren neue Werkzeuge zur präventiven Absicherung.",
+    "detailedSummary": "In einem Testlauf mit virtuellen Routern hat sich gezeigt, dass Künstliche Intelligenz effektiv bei der Identifizierung und Behebung von Systemfehlern unterstützen kann. Diese Technologie versetzt Administratoren in die Lage, bereits vor der Veröffentlichung offizieller Patches gezielt zu handeln und ihre Systeme abzusichern. Der Ansatz verdeutlicht, wie maschinelles Lernen die Netzwerksicherheit praktisch verbessern kann. Durch die automatisierte Unterstützung wird die Reaktionszeit bei kritischen Schwachstellen deutlich verkürzt. Dies entlastet IT-Teams und trägt zu einer stabileren und sichereren digitalen Infrastruktur bei.",
+    "category": "Tech",
+    "originalUrl": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
+    "publishedAt": "2026-12-31T12:30:02.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "IGN",
+    "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Warhammer-Experten analysieren mögliche Szenarien einer Wiedererwachen des Imperators",
+    "summary": "Drei Experten für das Warhammer-40.000-Universum erörtern im Interview mögliche Handlungsstränge und Konsequenzen eines Erwachens des Imperators.",
+    "detailedSummary": "Das Gaming-Portal IGN hat drei führende Experten für die Hintergrundgeschichte des Tabletop-Rollenspiels Warhammer 40,000 befragt. Im Mittelpunkt der Diskussion steht das hypothetische Szenario, was passieren würde, wenn der zentral verehrte Imperator der Menschheit aus seinem Stasis-Zustand erwacht. Die Lore-Kenner analysieren dabei die weitreichenden politischen, religiösen und militärischen Folgen für das fiktive Science-Fiction-Universum. Für Fans der Reihe bietet diese fundierte Auseinandersetzung einen spannenden Blick in die tiefere Mythologie des Franchise. Solche kreativen Analysen bereichern den Diskurs innerhalb der Gaming- und Medien-Community und beleuchten komplexe erzählerische Zusammenhänge.",
+    "category": "Gaming",
+    "originalUrl": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
+    "publishedAt": "2026-12-31T12:05:24.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "heise online",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Deutsche Bahn plant den Einsatz von KI zur Reduzierung von Durchsage-Lärm",
+    "summary": "Um das oft als unübersichtlich empfundene Ansagen-Chaos bei Gleiswechseln und Störungen zu ordnen, setzt die Deutsche Bahn künftig auf Künstliche Intelligenz.",
+    "detailedSummary": "Bahn-Chefin Evelyn Palla hat angekündigt, die zahlreichen Durchsagen auf Bahnhöfen mithilfe von Künstlicher Intelligenz zu bündeln und zu reduzieren. Reisende sind bei kurzfristigen Gleiswechseln oder Betriebsstörungen häufig von einer Flut an akustischen Informationen überfordert. Durch den intelligenten Einsatz von Technologie sollen Ansagen künftig zielgerichteter und verständlicher ausgespielt werden. Dies stellt eine praktische Verbesserung für den täglichen Pendlerverkehr dar und soll zu einer entspannteren Reiseatmosphäre beitragen. Das Projekt zeigt, wie konkrete Anwendungen von Künstlicher Intelligenz im Alltag spürbare Erleichterungen schaffen können.",
+    "category": "Tech",
+    "originalUrl": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-31T11:50:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Golem.de",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "KI unterbietet jahrzehntealten Weltrekord im Super-Mario-Bros.-Speedrun deutlich",
+    "summary": "Ein mithilfe von KI erstellter TAS-Speedrun hat den alten Rekord im Klassiker Super Mario Bros. massiv von knapp fünf Minuten auf 57 Sekunden verkürzt.",
+    "detailedSummary": "Ein neu entwickelter KI-Ansatz hat einen alten Weltrekord im Konsolenklassiker Super Mario Bros. radikal gebrochen. Während der bisherige Rekord für einen Tool-Assisted Speedrun (TAS) bei 4 Minuten und 54 Sekunden lag, absolvierte das KI-gesteuerte Programm das Spiel in nur noch 57 Sekunden. Diese enorme Verbesserung demonstriert eindrucksvoll das Potenzial von künstlicher Intelligenz bei der Optimierung komplexer Abläufe und Spielstrategien. Solche algorithmischen Durchbrüche liefern wertvolle Einblicke in die Leistungsfähigkeit moderner Rechenmethoden und Problemlösungsansätze. Es ist ein faszinierender Beleg dafür, wie Technologie traditionelle Grenzen in digitalen Systemen neu definieren kann.",
+    "category": "Gaming",
+    "originalUrl": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
+    "publishedAt": "2026-12-31T11:47:02.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
+    "score": 8,
+    "honestTitle": "Zehn Geschichten über gesellschaftlichen Zusammenhalt und Nächstenliebe aus dem Jahr 2026",
+    "summary": "Ein Rückblick auf zehn beliebte Geschichten des Jahres 2026 zeigt, wie freiwillige Helfer und Prominente das Leben von Menschen in Not verbessern.",
+    "detailedSummary": "Das Good News Network hat zehn besonders populäre Geschichten über menschliche Hilfsbereitschaft aus dem Jahr 2026 zusammengetragen. Die Berichte schildern Einsätze von gewöhnlichen Bürgern und bekannten Persönlichkeiten, die an Orten wie verschneiten Autobahnen, vor Gefängnissen oder in vollen Veranstaltungszentren Unterstützung leisteten. Ein Beispiel ist eine Aktion im April, bei der Tausende Freiwillige Betten für bedürftige Kinder bauten. Diese Sammlung verdeutlicht das Ausmaß an ehrenamtlichem Engagement und Solidarität im Laufe des Jahres. Sie bietet einen inspirierenden Überblick über positive gesellschaftliche Entwicklungen und den Einsatz für den Nächsten.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+    "publishedAt": "2026-12-31T11:30:11.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Deutsche Bahn plant Reduzierung von Lautsprecherdurchsagen durch Künstliche Intelligenz",
+    "summary": "Die Deutsche Bahn will die Menge an akustischen Durchsagen an Bahnhöfen verringern, um Reisende zu entlasten. Dabei soll moderne Technologie wie Künstliche Intelligenz unterstützen, um Informationen gezielter und seltener zu übermitteln.",
+    "detailedSummary": "Reisende an deutschen Bahnhöfen sind häufig einer Vielzahl von automatisierten und manuellen Durchsagen ausgesetzt, die bei Störungen oder Gleiswechseln zu einer Informationsüberlastung führen können. Die zuständige Bahn-Vorständin Evelyn Palla hat nun angekündigt, gegen diese sogenannte Dauerbeschallung vorzugehen. Mithilfe von Künstlicher Intelligenz sollen Durchsagen künftig besser gebündelt, koordiniert und auf das notwendige Maß reduziert werden. Dies soll zu einer ruhigeren Atmosphäre an den Bahnhöfen beitragen und die Orientierung für die Fahrgäste erleichtern. Die Maßnahme stellt einen konkreten Schritt dar, den Komfort im öffentlichen Nah- und Fernverkehr durch den sinnvollen Einsatz neuer Technologien zu verbessern.",
+    "category": "Tech",
+    "originalUrl": "https://rp-online.de/wirtschaft/unternehmen/bahn-chefin-evelyn-palla-will-durchsage-chaos-mit-ki-eindaemmen_aid-160822063",
+    "publishedAt": "2026-12-31T10:46:00.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Tagesschau",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Gesundheitsministerium plant Maßnahmen zur Reduzierung des Alkoholkonsums",
+    "summary": "Das Bundesgesundheitsministerium erarbeitet Strategien, um dem gesundheitsgefährdenden Alkoholkonsum in der Bevölkerung entgegenzuwirken.",
+    "detailedSummary": "Da rund ein Drittel der Erwachsenen in Deutschland Alkohol in Mengen konsumiert, die zu gesundheitlichen Schäden führen können, rückt das Thema stärker in den Fokus der Politik. Das Gesundheitsministerium prüft derzeit konkrete Ansätze und Maßnahmen, um das riskante Trinkverhalten zu verringern. Dies stellt einen wichtigen Schritt dar, um das Bewusstsein für die gesundheitlichen Risiken von Alkohol zu schärfen und präventiv zu handeln. Durch gezielte Aufklärung und politische Initiativen soll langfristig die Volksgesundheit gestärkt werden. Solche Reformen können dazu beitragen, alkoholbedingte Erkrankungen zu reduzieren und das Hilfesystem für Betroffene zu verbessern.",
+    "category": "Gesundheit",
+    "originalUrl": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
+    "publishedAt": "2026-12-31T10:18:28.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "source": "Polygon",
     "originalLang": "en",
     "score": 7,
@@ -111,6 +195,18 @@
     "id": "aHR0cHM6Ly93d3cu",
     "source": "Good News Network",
     "originalLang": "en",
+    "score": 7,
+    "honestTitle": "Ausdauerläufer absolviert 365 Halbmarathons in einem Jahr für den guten Zweck",
+    "summary": "Ein britischer Extremläufer läuft seit Beginn des Jahres jeden Tag einen Halbmarathon und sammelt damit Spenden für ein Hospiz.",
+    "detailedSummary": "Der Ausdauerläufer Mark Allison aus Nordengland, bekannt als „Run Geordie Run“, hat sich einer extremen Herausforderung gestellt. Seit dem 1. Januar läuft er jeden Tag einen kompletten Halbmarathon, um Spenden für ein Hospiz im Gedenken an seine Familie zu sammeln. Bisher konnte er rund 10.300 US-Dollar für den guten Zweck generieren. Am Silvesterabend plant er, seinen 365. Lauf in Folge erfolgreich zu beenden. Diese bemerkenswerte Leistung zeigt großen persönlichen Einsatz und unterstützt eine wichtige soziale Einrichtung.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+    "publishedAt": "2026-12-30T16:46:42.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Good News Network",
+    "originalLang": "en",
     "score": 8,
     "honestTitle": "Wiederansiedlungsprogramm bringt seltene Karakal-Wildkatze in die saudi-arabische Wüste zurück",
     "summary": "Umweltschützer haben erstmals seit den 1990er Jahren wieder arabische Karakale in einem Naturreservat im Nordwesten Saudi-Arabiens freigelassen.",
@@ -202,6 +298,18 @@
     "category": "Umwelt",
     "originalUrl": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
     "publishedAt": "2026-12-30T14:00:39.000Z"
+  },
+  {
+    "id": "aHR0cHM6Ly9ycC1v",
+    "source": "Rheinische Post",
+    "originalLang": "de",
+    "score": 7,
+    "honestTitle": "Vier Jahre nach Verschwinden: Vermisste Katze Joy in Krefeld wiedergefunden",
+    "summary": "Nach mehr als 1500 Tagen wurde die vermisste Katze Joy in Krefeld wiedergefunden. Dank eines Hinweises von Müllsammlern konnte das Tier zu seiner erleichterten Besitzerin zurückkehren.",
+    "detailedSummary": "Mehr als vier Jahre nach ihrem Verschwinden ist die Glückskatze Joy wieder mit ihrer Besitzerin Kerstin Schade vereint. Das Tier war im Jahr 2020 entlaufen, woraufhin die Familie intensiv nach ihr gesucht und die Hoffnung nie aufgegeben hatte. Am Montagabend folgte schließlich der erlösende Anruf, nachdem aufmerksame Müllsammler die Katze entdeckt hatten. Ein dort ausgelesener Chip brachte Gewissheit über die Identität des Tieres und ermöglichte die schnelle Zusammenführung. Die Geschichte zeigt, wie wichtig die Kennzeichnung von Haustieren ist und dass man die Hoffnung bei vermissten Tieren selbst nach Jahren nicht aufgeben sollte.",
+    "category": "Gesellschaft",
+    "originalUrl": "https://rp-online.de/nrw/staedte/dormagen/dormagen-vermisste-katze-joy-nach-mehr-als-vier-jahren-gefunden_aid-160730983",
+    "publishedAt": "2026-12-30T13:59:00.000Z"
   },
   {
     "id": "aHR0cHM6Ly93d3cu",
